@@ -1,0 +1,537 @@
+txn_id,date_key,full_date,txn_timestamp,billing_month,merchant_name,description,category_name,category_id,payment_method,payment_method_id,txn_type,gross_amount,signed_amount,categorization_source,is_month_end,is_month_end_boundary,is_weekend,year_num,month_num,month_name,quarter_num
+TXN-1023,20250101,2025-01-01,2025-01-01 00:00:00,2025-01,City Water Works,Municipal water utility,Utilities & Internet,3,Bank Transfer,1,DEBIT,36.6,36.6,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1035,20250101,2025-01-01,2025-01-01 00:00:00,2025-01,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Credit Card,2,DEBIT,67.92,67.92,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1001,20250102,2025-01-02,2025-01-02 00:00:00,2025-01,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1002,20250102,2025-01-02,2025-01-02 00:00:00,2025-01,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1020,20250103,2025-01-03,2025-01-03 00:00:00,2025-01,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Debit Card,3,DEBIT,14.07,14.07,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1029,20250103,2025-01-03,2025-01-03 00:00:00,2025-01,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,UPI,4,DEBIT,57.76,57.76,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1016,20250104,2025-01-04,2025-01-04 00:00:00,2025-01,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,44.96,44.96,RULE_MATCH,N,N,Y,2025,1,Jan,1
+TXN-1019,20250104,2025-01-04,2025-01-04 00:00:00,2025-01,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Debit Card,3,DEBIT,14.73,14.73,SOURCE,N,N,Y,2025,1,Jan,1
+TXN-1012,20250105,2025-01-05,2025-01-05 00:00:00,2025-01,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Debit Card,3,DEBIT,12.7,12.7,SOURCE,N,N,Y,2025,1,Jan,1
+TXN-1031,20250105,2025-01-05,2025-01-05 11:18:00,2025-01,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Credit Card,2,DEBIT,36.1,36.1,RULE_MATCH,N,N,Y,2025,1,Jan,1
+TXN-1030,20250106,2025-01-06,2025-01-06 00:00:00,2025-01,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,UPI,4,DEBIT,61.59,61.59,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1034,20250107,2025-01-07,2025-01-07 00:00:00,2025-01,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Debit Card,3,DEBIT,106.27,106.27,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1004,20250108,2025-01-08,2025-01-08 00:00:00,2025-01,Aldi Supermarket,Fresh food and dairy,Groceries,2,Credit Card,2,DEBIT,44.69,44.69,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1025,20250108,2025-01-08,2025-01-08 00:00:00,2025-01,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,UPI,4,DEBIT,52.61,52.61,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1028,20250108,2025-01-08,2025-01-08 00:00:00,2025-01,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Debit Card,3,DEBIT,32.11,32.11,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1005,20250109,2025-01-09,2025-01-09 00:00:00,2025-01,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,180.72,180.72,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1039,20250109,2025-01-09,2025-01-09 00:00:00,2025-01,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,53.83,53.83,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1013,20250112,2025-01-12,2025-01-12 00:00:00,2025-01,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Debit Card,3,DEBIT,16.64,16.64,SOURCE,N,N,Y,2025,1,Jan,1
+TXN-1008,20250113,2025-01-13,2025-01-13 00:00:00,2025-01,Trader Joes #104,Weekly groceries,Groceries,2,Credit Card,2,DEBIT,94.76,94.76,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1022,20250113,2025-01-13,2025-01-13 00:00:00,2025-01,City Water Works,Municipal water utility,Utilities & Internet,3,Bank Transfer,1,DEBIT,39.47,39.47,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1033,20250113,2025-01-13,2025-01-13 00:00:00,2025-01,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Debit Card,3,DEBIT,76.27,76.27,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1026,20250115,2025-01-15,2025-01-15 00:00:00,2025-01,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Debit Card,3,DEBIT,31.52,31.52,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1017,20250117,2025-01-17,2025-01-17 00:00:00,2025-01,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Credit Card,2,DEBIT,20.64,20.64,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1032,20250117,2025-01-17,2025-01-17 00:00:00,2025-01,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Credit Card,2,DEBIT,86.86,86.86,RULE_MATCH,N,N,N,2025,1,Jan,1
+TXN-1003,20250119,2025-01-19,2025-01-19 00:00:00,2025-01,Trader Joes #104,Weekly groceries,Groceries,2,Debit Card,3,DEBIT,44.47,44.47,SOURCE,N,N,Y,2025,1,Jan,1
+TXN-1007,20250119,2025-01-19,2025-01-19 00:00:00,2025-01,Costco Wholesale,Bulk household groceries,Groceries,2,Debit Card,3,DEBIT,91.96,91.96,SOURCE,N,N,Y,2025,1,Jan,1
+TXN-1009,20250120,2025-01-20,2025-01-20 00:00:00,2025-01,Trader Joes #104,Weekly groceries,Groceries,2,UPI,4,DEBIT,86.33,86.33,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1010,20250122,2025-01-22,2025-01-22 00:00:00,2025-01,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Credit Card,2,DEBIT,19.57,19.57,RULE_MATCH,N,N,N,2025,1,Jan,1
+TXN-1037,20250122,2025-01-22,2025-01-22 00:00:00,2025-01,Netflix.com,Monthly streaming plan,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,15.99,15.99,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1038,20250124,2025-01-24,2025-01-24 00:00:00,2025-01,Netflix.com,Monthly streaming plan,Entertainment & Subscriptions,8,UPI,4,DEBIT,15.99,15.99,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1018,20250125,2025-01-25,2025-01-25 00:00:00,2025-01,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,UPI,4,DEBIT,79.95,79.95,SOURCE,N,N,Y,2025,1,Jan,1
+TXN-1040,20250125,2025-01-25,2025-01-25 10:40:00,2025-01,AMC Theatres,Movie tickets and snacks,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,45.52,45.52,SOURCE,N,N,Y,2025,1,Jan,1
+TXN-1006,20250126,2025-01-26,2025-01-26 00:00:00,2025-01,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,130.94,130.94,SOURCE,N,N,Y,2025,1,Jan,1
+TXN-1014,20250126,2025-01-26,2025-01-26 00:00:00,2025-01,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,UPI,4,DEBIT,17.76,17.76,SOURCE,N,N,Y,2025,1,Jan,1
+TXN-1027,20250126,2025-01-26,2025-01-26 00:00:00,2025-01,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,UPI,4,DEBIT,47.49,47.49,SOURCE,N,N,Y,2025,1,Jan,1
+TXN-1015,20250128,2025-01-28,2025-01-28 00:00:00,2025-01,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Debit Card,3,DEBIT,39.62,39.62,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1024,20250129,2025-01-29,2025-01-29 00:00:00,2025-01,Metro Power & Light,Monthly electricity bill,Utilities & Internet,3,Bank Transfer,1,DEBIT,102.82,102.82,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1011,20250130,2025-01-30,2025-01-30 00:00:00,2025-01,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Debit Card,3,DEBIT,19.04,19.04,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1036,20250130,2025-01-30,2025-01-30 00:00:00,2025-01,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Cash,5,DEBIT,17.71,17.71,SOURCE,N,N,N,2025,1,Jan,1
+TXN-1021,20250131,2025-01-31,2025-01-31 00:00:00,2025-01,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Debit Card,3,DEBIT,12.98,12.98,SOURCE,Y,N,N,2025,1,Jan,1
+TXN-1527,20250131,2025-01-31,2025-01-31 23:59:59,2025-01,Uber Trip,Late night month-end ride,Transport & Fuel,5,Credit Card,2,DEBIT,24.8,24.8,SOURCE,Y,Y,N,2025,1,Jan,1
+TXN-1068,20250201,2025-02-01,2025-02-01 00:00:00,2025-02,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Credit Card,2,DEBIT,48.73,48.73,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1041,20250202,2025-02-02,2025-02-02 00:00:00,2025-02,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1042,20250202,2025-02-02,2025-02-02 00:00:00,2025-02,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1058,20250202,2025-02-02,2025-02-02 00:00:00,2025-02,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Debit Card,3,DEBIT,11.92,11.92,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1075,20250203,2025-02-03,2025-02-03 00:00:00,2025-02,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Cash,5,DEBIT,58.85,58.85,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1055,20250207,2025-02-07,2025-02-07 00:00:00,2025-02,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Credit Card,2,DEBIT,63.52,63.52,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1045,20250208,2025-02-08,2025-02-08 00:00:00,2025-02,Whole Foods Market,Organic produce and pantry,Groceries,2,UPI,4,DEBIT,116.03,116.03,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1048,20250208,2025-02-08,2025-02-08 00:00:00,2025-02,Whole Foods Market,Organic produce and pantry,Groceries,2,Credit Card,2,DEBIT,51.03,51.03,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1060,20250208,2025-02-08,2025-02-08 00:00:00,2025-02,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,23.37,23.37,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1080,20250208,2025-02-08,2025-02-08 00:00:00,2025-02,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,UPI,4,DEBIT,42.78,42.78,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1053,20250210,2025-02-10,2025-02-10 00:00:00,2025-02,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Debit Card,3,DEBIT,27.79,27.79,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1074,20250210,2025-02-10,2025-02-10 00:00:00,2025-02,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Debit Card,3,DEBIT,27.31,27.31,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1057,20250211,2025-02-11,2025-02-11 00:00:00,2025-02,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Credit Card,2,DEBIT,46.56,46.56,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1070,20250211,2025-02-11,2025-02-11 11:29:00,2025-02,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Debit Card,3,DEBIT,68.07,68.07,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1064,20250211,2025-02-11,2025-02-11 13:57:00,2025-02,City Water Works,Municipal water utility,Utilities & Internet,3,Bank Transfer,1,DEBIT,42.8,42.8,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1047,20250213,2025-02-13,2025-02-13 00:00:00,2025-02,Trader Joes #104,Weekly groceries,Groceries,2,Credit Card,2,DEBIT,113.26,113.26,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1051,20250213,2025-02-13,2025-02-13 00:00:00,2025-02,Trader Joes #104,Weekly groceries,Groceries,2,UPI,4,DEBIT,57.78,57.78,RULE_MATCH,N,N,N,2025,2,Feb,1
+TXN-1069,20250213,2025-02-13,2025-02-13 00:00:00,2025-02,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Credit Card,2,DEBIT,52.56,52.56,RULE_MATCH,N,N,N,2025,2,Feb,1
+TXN-1043,20250214,2025-02-14,2025-02-14 00:00:00,2025-02,Whole Foods Market,Organic produce and pantry,Groceries,2,Credit Card,2,DEBIT,60.59,60.59,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1052,20250214,2025-02-14,2025-02-14 00:00:00,2025-02,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,UPI,4,DEBIT,78.51,78.51,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1078,20250214,2025-02-14,2025-02-14 00:00:00,2025-02,Spotify Premium,Music subscription,Entertainment & Subscriptions,8,UPI,4,DEBIT,11.99,11.99,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1079,20250214,2025-02-14,2025-02-14 00:00:00,2025-02,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,UPI,4,DEBIT,43.69,43.69,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1065,20250214,2025-02-14,2025-02-14 13:34:00,2025-02,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Debit Card,3,DEBIT,43.05,43.05,RULE_MATCH,N,N,N,2025,2,Feb,1
+TXN-1073,20250215,2025-02-15,2025-02-15 19:16:00,2025-02,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Credit Card,2,DEBIT,94.02,94.02,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1056,20250216,2025-02-16,2025-02-16 00:00:00,2025-02,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Debit Card,3,DEBIT,46.79,46.79,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1081,20250216,2025-02-16,2025-02-16 11:22:00,2025-02,Spotify Premium,Music subscription,Entertainment & Subscriptions,8,UPI,4,DEBIT,11.99,11.99,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1077,20250217,2025-02-17,2025-02-17 00:00:00,2025-02,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Credit Card,2,DEBIT,14.68,14.68,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1082,20250217,2025-02-17,2025-02-17 00:00:00,2025-02,Delta Air Lines,Domestic flight booking,Travel & Hotels,9,Credit Card,2,DEBIT,207.24,207.24,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1067,20250218,2025-02-18,2025-02-18 00:00:00,2025-02,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,UPI,4,DEBIT,45.29,45.29,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1050,20250219,2025-02-19,2025-02-19 00:00:00,2025-02,Whole Foods Market,Organic produce and pantry,Groceries,2,UPI,4,DEBIT,44.0,44.0,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1049,20250221,2025-02-21,2025-02-21 00:00:00,2025-02,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,152.95,152.95,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1044,20250222,2025-02-22,2025-02-22 00:00:00,2025-02,Whole Foods Market,Organic produce and pantry,Groceries,2,UPI,4,DEBIT,43.53,43.53,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1054,20250222,2025-02-22,2025-02-22 00:00:00,2025-02,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,UPI,4,DEBIT,11.61,11.61,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1059,20250223,2025-02-23,2025-02-23 00:00:00,2025-02,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Credit Card,2,DEBIT,16.69,16.69,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1083,20250223,2025-02-23,2025-02-23 15:28:00,2025-02,Airbnb Booking,Short stay lodging,Travel & Hotels,9,Credit Card,2,DEBIT,197.22,197.22,SOURCE,N,N,Y,2025,2,Feb,1
+TXN-1072,20250225,2025-02-25,2025-02-25 00:00:00,2025-02,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Credit Card,2,DEBIT,50.51,50.51,RULE_MATCH,N,N,N,2025,2,Feb,1
+TXN-1063,20250225,2025-02-25,2025-02-25 20:33:00,2025-02,City Water Works,Municipal water utility,Utilities & Internet,3,Bank Transfer,1,DEBIT,41.69,41.69,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1046,20250226,2025-02-26,2025-02-26 00:00:00,2025-02,Costco Wholesale,Bulk household groceries,Groceries,2,UPI,4,DEBIT,165.22,165.22,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1076,20250226,2025-02-26,2025-02-26 00:00:00,2025-02,City Dental Clinic,Routine checkup copay,Healthcare & Pharmacy,4,Credit Card,2,DEBIT,118.79,118.79,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1061,20250226,2025-02-26,2025-02-26 15:42:00,2025-02,FiberNet Broadband,High-speed internet plan,Utilities & Internet,3,Credit Card,2,DEBIT,65.0,65.0,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1062,20250227,2025-02-27,2025-02-27 00:00:00,2025-02,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Bank Transfer,1,DEBIT,45.0,45.0,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1071,20250227,2025-02-27,2025-02-27 00:00:00,2025-02,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Credit Card,2,DEBIT,48.78,48.78,SOURCE,N,N,N,2025,2,Feb,1
+TXN-1066,20250228,2025-02-28,2025-02-28 00:00:00,2025-02,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,UPI,4,DEBIT,50.12,50.12,SOURCE,Y,N,N,2025,2,Feb,1
+TXN-1084,20250228,2025-02-28,2025-02-28 00:00:00,2025-02,Amazon Marketplace,Order return refund,Shopping & Electronics,7,Credit Card,2,REFUND,48.5,-48.5,SOURCE,Y,N,N,2025,2,Feb,1
+TXN-1528,20250228,2025-02-28,2025-02-28 00:00:00,2025-02,Trader Joes #104,Feb month-end grocery run,Groceries,2,Debit Card,3,DEBIT,56.4,56.4,RULE_MATCH,Y,N,N,2025,2,Feb,1
+TXN-1096,20250301,2025-03-01,2025-03-01 00:00:00,2025-03,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,UPI,4,DEBIT,18.74,18.74,SOURCE,N,N,Y,2025,3,Mar,1
+TXN-1085,20250302,2025-03-02,2025-03-02 00:00:00,2025-03,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,Y,2025,3,Mar,1
+TXN-1086,20250302,2025-03-02,2025-03-02 00:00:00,2025-03,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,Y,2025,3,Mar,1
+TXN-1090,20250302,2025-03-02,2025-03-02 00:00:00,2025-03,Trader Joes #104,Weekly groceries,Groceries,2,Debit Card,3,DEBIT,99.89,99.89,SOURCE,N,N,Y,2025,3,Mar,1
+TXN-1105,20250303,2025-03-03,2025-03-03 00:00:00,2025-03,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Bank Transfer,1,DEBIT,45.0,45.0,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1117,20250303,2025-03-03,2025-03-03 00:00:00,2025-03,Spotify Premium,Music subscription,Entertainment & Subscriptions,8,UPI,4,DEBIT,11.99,11.99,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1097,20250303,2025-03-03,2025-03-03 18:14:00,2025-03,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,22.86,22.86,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1098,20250304,2025-03-04,2025-03-04 00:00:00,2025-03,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,18.71,18.71,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1120,20250306,2025-03-06,2025-03-06 00:00:00,2025-03,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,56.13,56.13,RULE_MATCH,N,N,N,2025,3,Mar,1
+TXN-1088,20250307,2025-03-07,2025-03-07 00:00:00,2025-03,Whole Foods Market,Organic produce and pantry,Groceries,2,Credit Card,2,DEBIT,75.19,75.19,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1093,20250308,2025-03-08,2025-03-08 00:00:00,2025-03,Trader Joes #104,Weekly groceries,Groceries,2,UPI,4,DEBIT,105.45,105.45,SOURCE,N,N,Y,2025,3,Mar,1
+TXN-1114,20250308,2025-03-08,2025-03-08 00:00:00,2025-03,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Debit Card,3,DEBIT,75.79,75.79,SOURCE,N,N,Y,2025,3,Mar,1
+TXN-1113,20250311,2025-03-11,2025-03-11 00:00:00,2025-03,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Credit Card,2,DEBIT,150.97,150.97,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1104,20250311,2025-03-11,2025-03-11 14:44:00,2025-03,FiberNet Broadband,High-speed internet plan,Utilities & Internet,3,Bank Transfer,1,DEBIT,65.0,65.0,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1092,20250313,2025-03-13,2025-03-13 00:00:00,2025-03,Trader Joes #104,Weekly groceries,Groceries,2,Credit Card,2,DEBIT,89.89,89.89,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1103,20250314,2025-03-14,2025-03-14 00:00:00,2025-03,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Debit Card,3,DEBIT,32.75,32.75,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1106,20250314,2025-03-14,2025-03-14 00:00:00,2025-03,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Bank Transfer,1,DEBIT,45.0,45.0,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1532,20250314,2025-03-14,2025-03-14 00:00:00,2025-03,LOCAL KIOSK #99,Miscellaneous counter item,Uncategorized,10,Cash,5,DEBIT,18.5,18.5,FALLBACK,N,N,N,2025,3,Mar,1
+TXN-1094,20250315,2025-03-15,2025-03-15 00:00:00,2025-03,Aldi Supermarket,Fresh food and dairy,Groceries,2,Debit Card,3,DEBIT,45.84,45.84,SOURCE,N,N,Y,2025,3,Mar,1
+TXN-1091,20250316,2025-03-16,2025-03-16 00:00:00,2025-03,Costco Wholesale,Bulk household groceries,Groceries,2,Debit Card,3,DEBIT,119.07,119.07,SOURCE,N,N,Y,2025,3,Mar,1
+TXN-1107,20250318,2025-03-18,2025-03-18 00:00:00,2025-03,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,Debit Card,3,DEBIT,47.88,47.88,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1102,20250319,2025-03-19,2025-03-19 00:00:00,2025-03,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Credit Card,2,DEBIT,71.28,71.28,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1101,20250320,2025-03-20,2025-03-20 00:00:00,2025-03,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Credit Card,2,DEBIT,42.02,42.02,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1099,20250320,2025-03-20,2025-03-20 19:52:00,2025-03,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,63.05,63.05,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1119,20250321,2025-03-21,2025-03-21 00:00:00,2025-03,Spotify Premium,Music subscription,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,11.99,11.99,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1087,20250323,2025-03-23,2025-03-23 00:00:00,2025-03,Costco Wholesale,Bulk household groceries,Groceries,2,UPI,4,DEBIT,115.66,115.66,SOURCE,N,N,Y,2025,3,Mar,1
+TXN-1108,20250323,2025-03-23,2025-03-23 00:00:00,2025-03,Uber Trip,City ride share,Transport & Fuel,5,Credit Card,2,DEBIT,26.32,26.32,SOURCE,N,N,Y,2025,3,Mar,1
+TXN-1112,20250324,2025-03-24,2025-03-24 00:00:00,2025-03,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Debit Card,3,DEBIT,159.45,159.45,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1115,20250326,2025-03-26,2025-03-26 00:00:00,2025-03,City Dental Clinic,Routine checkup copay,Healthcare & Pharmacy,4,Cash,5,DEBIT,118.56,118.56,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1089,20250327,2025-03-27,2025-03-27 00:00:00,2025-03,Trader Joes #104,Weekly groceries,Groceries,2,Credit Card,2,DEBIT,60.88,60.88,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1110,20250327,2025-03-27,2025-03-27 00:00:00,2025-03,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Debit Card,3,DEBIT,36.82,36.82,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1116,20250328,2025-03-28,2025-03-28 00:00:00,2025-03,Walgreens Health,Wellness and pharmacy,Healthcare & Pharmacy,4,Debit Card,3,DEBIT,48.34,48.34,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1111,20250328,2025-03-28,2025-03-28 09:17:00,2025-03,Uber Trip,City ride share,Transport & Fuel,5,UPI,4,DEBIT,32.09,32.09,SOURCE,N,N,N,2025,3,Mar,1
+TXN-1095,20250331,2025-03-31,2025-03-31 00:00:00,2025-03,Trader Joes #104,Weekly groceries,Groceries,2,UPI,4,DEBIT,93.92,93.92,SOURCE,Y,N,N,2025,3,Mar,1
+TXN-1100,20250331,2025-03-31,2025-03-31 00:00:00,2025-03,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Debit Card,3,DEBIT,17.1,17.1,SOURCE,Y,N,N,2025,3,Mar,1
+TXN-1109,20250331,2025-03-31,2025-03-31 00:00:00,2025-03,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,UPI,4,DEBIT,53.3,53.3,SOURCE,Y,N,N,2025,3,Mar,1
+TXN-1118,20250331,2025-03-31,2025-03-31 00:00:00,2025-03,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,48.74,48.74,SOURCE,Y,N,N,2025,3,Mar,1
+TXN-1529,20250331,2025-03-31,2025-03-31 23:58:30,2025-03,Starbucks #412,Month-end midnight snack,Dining & Coffee,6,UPI,4,DEBIT,11.25,11.25,SOURCE,Y,Y,N,2025,3,Mar,1
+TXN-1157,20250401,2025-04-01,2025-04-01 00:00:00,2025-04,AMC Theatres,Movie tickets and snacks,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,38.86,38.86,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1121,20250402,2025-04-02,2025-04-02 00:00:00,2025-04,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1142,20250402,2025-04-02,2025-04-02 00:00:00,2025-04,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Debit Card,3,DEBIT,40.82,40.82,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1122,20250402,2025-04-02,2025-04-02 09:15:00,2025-04,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1133,20250403,2025-04-03,2025-04-03 00:00:00,2025-04,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Debit Card,3,DEBIT,23.5,23.5,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1149,20250403,2025-04-03,2025-04-03 00:00:00,2025-04,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Debit Card,3,DEBIT,81.19,81.19,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1158,20250403,2025-04-03,2025-04-03 00:00:00,2025-04,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,UPI,4,DEBIT,45.32,45.32,RULE_MATCH,N,N,N,2025,4,Apr,2
+TXN-1134,20250403,2025-04-03,2025-04-03 20:25:00,2025-04,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,38.61,38.61,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1126,20250404,2025-04-04,2025-04-04 00:00:00,2025-04,Aldi Supermarket,Fresh food and dairy,Groceries,2,UPI,4,DEBIT,62.32,62.32,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1137,20250405,2025-04-05,2025-04-05 00:00:00,2025-04,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Credit Card,2,DEBIT,8.7,8.7,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1131,20250406,2025-04-06,2025-04-06 00:00:00,2025-04,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,UPI,4,DEBIT,20.8,20.8,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1159,20250406,2025-04-06,2025-04-06 00:00:00,2025-04,AMC Theatres,Movie tickets and snacks,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,39.32,39.32,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1140,20250408,2025-04-08,2025-04-08 00:00:00,2025-04,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Credit Card,2,DEBIT,45.0,45.0,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1127,20250409,2025-04-09,2025-04-09 00:00:00,2025-04,Aldi Supermarket,Fresh food and dairy,Groceries,2,UPI,4,DEBIT,79.9,79.9,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1132,20250409,2025-04-09,2025-04-09 00:00:00,2025-04,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Credit Card,2,DEBIT,21.41,21.41,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1155,20250410,2025-04-10,2025-04-10 00:00:00,2025-04,City Dental Clinic,Routine checkup copay,Healthcare & Pharmacy,4,Debit Card,3,DEBIT,88.34,88.34,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1136,20250411,2025-04-11,2025-04-11 00:00:00,2025-04,DoorDash Order,Takeout food delivery,Dining & Coffee,6,UPI,4,DEBIT,24.64,24.64,RULE_MATCH,N,N,N,2025,4,Apr,2
+TXN-1152,20250411,2025-04-11,2025-04-11 00:00:00,2025-04,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Credit Card,2,DEBIT,72.44,72.44,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1145,20250412,2025-04-12,2025-04-12 00:00:00,2025-04,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Debit Card,3,DEBIT,40.66,40.66,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1138,20250412,2025-04-12,2025-04-12 18:47:00,2025-04,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Credit Card,2,DEBIT,45.0,45.0,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1141,20250413,2025-04-13,2025-04-13 00:00:00,2025-04,Metro Power & Light,Monthly electricity bill,Utilities & Internet,3,Bank Transfer,1,DEBIT,143.0,143.0,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1153,20250414,2025-04-14,2025-04-14 00:00:00,2025-04,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Debit Card,3,DEBIT,127.65,127.65,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1154,20250414,2025-04-14,2025-04-14 13:55:00,2025-04,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Credit Card,2,DEBIT,49.93,49.93,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1160,20250415,2025-04-15,2025-04-15 00:00:00,2025-04,Amazon Marketplace,Order return refund,Shopping & Electronics,7,Credit Card,2,REFUND,48.5,-48.5,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1151,20250415,2025-04-15,2025-04-15 22:14:00,2025-04,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Debit Card,3,DEBIT,76.07,76.07,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1148,20250416,2025-04-16,2025-04-16 00:00:00,2025-04,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Credit Card,2,DEBIT,45.94,45.94,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1146,20250417,2025-04-17,2025-04-17 00:00:00,2025-04,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,UPI,4,DEBIT,31.78,31.78,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1150,20250417,2025-04-17,2025-04-17 17:27:00,2025-04,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Credit Card,2,DEBIT,47.12,47.12,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1125,20250419,2025-04-19,2025-04-19 00:00:00,2025-04,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,181.2,181.2,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1135,20250419,2025-04-19,2025-04-19 00:00:00,2025-04,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,66.1,66.1,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1143,20250419,2025-04-19,2025-04-19 00:00:00,2025-04,Uber Trip,City ride share,Transport & Fuel,5,Credit Card,2,DEBIT,34.61,34.61,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1123,20250420,2025-04-20,2025-04-20 00:00:00,2025-04,Aldi Supermarket,Fresh food and dairy,Groceries,2,Credit Card,2,DEBIT,57.86,57.86,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1129,20250420,2025-04-20,2025-04-20 00:00:00,2025-04,Whole Foods Market,Organic produce and pantry,Groceries,2,Debit Card,3,DEBIT,97.71,97.71,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1147,20250420,2025-04-20,2025-04-20 00:00:00,2025-04,Uber Trip,City ride share,Transport & Fuel,5,Credit Card,2,DEBIT,32.36,32.36,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1124,20250422,2025-04-22,2025-04-22 00:00:00,2025-04,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,165.46,165.46,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1130,20250426,2025-04-26,2025-04-26 00:00:00,2025-04,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,63.5,63.5,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1128,20250427,2025-04-27,2025-04-27 00:00:00,2025-04,Aldi Supermarket,Fresh food and dairy,Groceries,2,UPI,4,DEBIT,45.17,45.17,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1139,20250427,2025-04-27,2025-04-27 00:00:00,2025-04,Metro Power & Light,Monthly electricity bill,Utilities & Internet,3,Credit Card,2,DEBIT,107.71,107.71,SOURCE,N,N,Y,2025,4,Apr,2
+TXN-1144,20250428,2025-04-28,2025-04-28 00:00:00,2025-04,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,Credit Card,2,DEBIT,50.4,50.4,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1156,20250428,2025-04-28,2025-04-28 00:00:00,2025-04,Walgreens Health,Wellness and pharmacy,Healthcare & Pharmacy,4,Cash,5,DEBIT,16.94,16.94,SOURCE,N,N,N,2025,4,Apr,2
+TXN-1162,20250502,2025-05-02,2025-05-02 00:00:00,2025-05,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,N,2025,5,May,2
+TXN-1190,20250502,2025-05-02,2025-05-02 00:00:00,2025-05,City Water Works,Municipal water utility,Utilities & Internet,3,Bank Transfer,1,DEBIT,49.48,49.48,SOURCE,N,N,N,2025,5,May,2
+TXN-1161,20250502,2025-05-02,2025-05-02 09:15:00,2025-05,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,N,2025,5,May,2
+TXN-1169,20250503,2025-05-03,2025-05-03 00:00:00,2025-05,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,95.59,95.59,SOURCE,N,N,Y,2025,5,May,2
+TXN-1180,20250503,2025-05-03,2025-05-03 00:00:00,2025-05,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,62.55,62.55,SOURCE,N,N,Y,2025,5,May,2
+TXN-1183,20250503,2025-05-03,2025-05-03 00:00:00,2025-05,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Credit Card,2,DEBIT,30.7,30.7,SOURCE,N,N,Y,2025,5,May,2
+TXN-1196,20250504,2025-05-04,2025-05-04 00:00:00,2025-05,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Debit Card,3,DEBIT,36.65,36.65,SOURCE,N,N,Y,2025,5,May,2
+TXN-1197,20250504,2025-05-04,2025-05-04 00:00:00,2025-05,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Credit Card,2,DEBIT,93.48,93.48,SOURCE,N,N,Y,2025,5,May,2
+TXN-1174,20250505,2025-05-05,2025-05-05 00:00:00,2025-05,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,131.89,131.89,SOURCE,N,N,N,2025,5,May,2
+TXN-1201,20250505,2025-05-05,2025-05-05 08:22:00,2025-05,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Debit Card,3,DEBIT,151.47,151.47,SOURCE,N,N,N,2025,5,May,2
+TXN-1182,20250505,2025-05-05,2025-05-05 17:45:00,2025-05,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,23.07,23.07,SOURCE,N,N,N,2025,5,May,2
+TXN-1170,20250508,2025-05-08,2025-05-08 00:00:00,2025-05,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,101.81,101.81,SOURCE,N,N,N,2025,5,May,2
+TXN-1193,20250508,2025-05-08,2025-05-08 08:20:00,2025-05,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,Credit Card,2,DEBIT,54.31,54.31,SOURCE,N,N,N,2025,5,May,2
+TXN-1168,20250510,2025-05-10,2025-05-10 00:00:00,2025-05,Aldi Supermarket,Fresh food and dairy,Groceries,2,UPI,4,DEBIT,29.25,29.25,SOURCE,N,N,Y,2025,5,May,2
+TXN-1175,20250510,2025-05-10,2025-05-10 00:00:00,2025-05,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Credit Card,2,DEBIT,5.89,5.89,SOURCE,N,N,Y,2025,5,May,2
+TXN-1194,20250510,2025-05-10,2025-05-10 00:00:00,2025-05,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Debit Card,3,DEBIT,47.23,47.23,SOURCE,N,N,Y,2025,5,May,2
+TXN-1204,20250510,2025-05-10,2025-05-10 00:00:00,2025-05,Spotify Premium,Music subscription,Entertainment & Subscriptions,8,UPI,4,DEBIT,11.99,11.99,SOURCE,N,N,Y,2025,5,May,2
+TXN-1207,20250511,2025-05-11,2025-05-11 09:05:00,2025-05,Marriott Courtyard,Weekend hotel stay,Travel & Hotels,9,Credit Card,2,DEBIT,171.07,171.07,SOURCE,N,N,Y,2025,5,May,2
+TXN-1181,20250511,2025-05-11,2025-05-11 09:37:00,2025-05,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Debit Card,3,DEBIT,18.47,18.47,SOURCE,N,N,Y,2025,5,May,2
+TXN-1179,20250512,2025-05-12,2025-05-12 00:00:00,2025-05,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Debit Card,3,DEBIT,14.47,14.47,SOURCE,N,N,N,2025,5,May,2
+TXN-1166,20250513,2025-05-13,2025-05-13 00:00:00,2025-05,Whole Foods Market,Organic produce and pantry,Groceries,2,Credit Card,2,DEBIT,54.1,54.1,SOURCE,N,N,N,2025,5,May,2
+TXN-1167,20250514,2025-05-14,2025-05-14 00:00:00,2025-05,Trader Joes #104,Weekly groceries,Groceries,2,UPI,4,DEBIT,118.46,118.46,SOURCE,N,N,N,2025,5,May,2
+TXN-1198,20250514,2025-05-14,2025-05-14 08:39:00,2025-05,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Debit Card,3,DEBIT,113.8,113.8,SOURCE,N,N,N,2025,5,May,2
+TXN-1187,20250514,2025-05-14,2025-05-14 13:43:00,2025-05,Metro Power & Light,Monthly electricity bill,Utilities & Internet,3,Credit Card,2,DEBIT,127.33,127.33,SOURCE,N,N,N,2025,5,May,2
+TXN-1208,20250515,2025-05-15,2025-05-15 00:00:00,2025-05,Airbnb Booking,Short stay lodging,Travel & Hotels,9,Credit Card,2,DEBIT,114.66,114.66,SOURCE,N,N,N,2025,5,May,2
+TXN-1164,20250517,2025-05-17,2025-05-17 00:00:00,2025-05,Aldi Supermarket,Fresh food and dairy,Groceries,2,Credit Card,2,DEBIT,30.73,30.73,SOURCE,N,N,Y,2025,5,May,2
+TXN-1178,20250517,2025-05-17,2025-05-17 00:00:00,2025-05,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Debit Card,3,DEBIT,5.91,5.91,SOURCE,N,N,Y,2025,5,May,2
+TXN-1188,20250518,2025-05-18,2025-05-18 00:00:00,2025-05,FiberNet Broadband,High-speed internet plan,Utilities & Internet,3,Credit Card,2,DEBIT,65.0,65.0,SOURCE,N,N,Y,2025,5,May,2
+TXN-1163,20250520,2025-05-20,2025-05-20 00:00:00,2025-05,Aldi Supermarket,Fresh food and dairy,Groceries,2,Credit Card,2,DEBIT,44.39,44.39,SOURCE,N,N,N,2025,5,May,2
+TXN-1176,20250520,2025-05-20,2025-05-20 00:00:00,2025-05,DoorDash Order,Takeout food delivery,Dining & Coffee,6,UPI,4,DEBIT,31.88,31.88,SOURCE,N,N,N,2025,5,May,2
+TXN-1186,20250520,2025-05-20,2025-05-20 00:00:00,2025-05,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Credit Card,2,DEBIT,13.2,13.2,SOURCE,N,N,N,2025,5,May,2
+TXN-1177,20250521,2025-05-21,2025-05-21 00:00:00,2025-05,DoorDash Order,Takeout food delivery,Dining & Coffee,6,UPI,4,DEBIT,36.15,36.15,SOURCE,N,N,N,2025,5,May,2
+TXN-1202,20250521,2025-05-21,2025-05-21 00:00:00,2025-05,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Credit Card,2,DEBIT,50.41,50.41,SOURCE,N,N,N,2025,5,May,2
+TXN-1200,20250521,2025-05-21,2025-05-21 14:23:00,2025-05,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Credit Card,2,DEBIT,58.27,58.27,RULE_MATCH,N,N,N,2025,5,May,2
+TXN-1173,20250522,2025-05-22,2025-05-22 00:00:00,2025-05,Aldi Supermarket,Fresh food and dairy,Groceries,2,UPI,4,DEBIT,61.87,61.87,SOURCE,N,N,N,2025,5,May,2
+TXN-1533,20250522,2025-05-22,2025-05-22 00:00:00,2025-05,VENMO P2P TRANSFER,Split bill payment,Uncategorized,10,UPI,4,DEBIT,45.0,45.0,FALLBACK,N,N,N,2025,5,May,2
+TXN-1171,20250524,2025-05-24,2025-05-24 00:00:00,2025-05,Costco Wholesale,Bulk household groceries,Groceries,2,UPI,4,DEBIT,166.5,166.5,SOURCE,N,N,Y,2025,5,May,2
+TXN-1172,20250525,2025-05-25,2025-05-25 00:00:00,2025-05,Whole Foods Market,Organic produce and pantry,Groceries,2,UPI,4,DEBIT,41.25,41.25,SOURCE,N,N,Y,2025,5,May,2
+TXN-1185,20250525,2025-05-25,2025-05-25 00:00:00,2025-05,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Debit Card,3,DEBIT,40.16,40.16,SOURCE,N,N,Y,2025,5,May,2
+TXN-1189,20250525,2025-05-25,2025-05-25 00:00:00,2025-05,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Bank Transfer,1,DEBIT,45.0,45.0,SOURCE,N,N,Y,2025,5,May,2
+TXN-1191,20250525,2025-05-25,2025-05-25 00:00:00,2025-05,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Credit Card,2,DEBIT,46.58,46.58,SOURCE,N,N,Y,2025,5,May,2
+TXN-1165,20250525,2025-05-25,2025-05-25 10:48:00,2025-05,Whole Foods Market,Organic produce and pantry,Groceries,2,Debit Card,3,DEBIT,56.21,56.21,SOURCE,N,N,Y,2025,5,May,2
+TXN-1192,20250529,2025-05-29,2025-05-29 00:00:00,2025-05,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Credit Card,2,DEBIT,30.75,30.75,RULE_MATCH,N,N,N,2025,5,May,2
+TXN-1203,20250529,2025-05-29,2025-05-29 00:00:00,2025-05,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Credit Card,2,DEBIT,64.4,64.4,SOURCE,N,N,N,2025,5,May,2
+TXN-1205,20250529,2025-05-29,2025-05-29 00:00:00,2025-05,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,UPI,4,DEBIT,37.58,37.58,SOURCE,N,N,N,2025,5,May,2
+TXN-1195,20250529,2025-05-29,2025-05-29 09:01:00,2025-05,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Debit Card,3,DEBIT,41.17,41.17,SOURCE,N,N,N,2025,5,May,2
+TXN-1206,20250530,2025-05-30,2025-05-30 00:00:00,2025-05,AMC Theatres,Movie tickets and snacks,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,28.4,28.4,RULE_MATCH,N,N,N,2025,5,May,2
+TXN-1184,20250531,2025-05-31,2025-05-31 00:00:00,2025-05,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Credit Card,2,DEBIT,46.45,46.45,SOURCE,Y,N,Y,2025,5,May,2
+TXN-1199,20250531,2025-05-31,2025-05-31 00:00:00,2025-05,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Debit Card,3,DEBIT,94.55,94.55,SOURCE,Y,N,Y,2025,5,May,2
+TXN-1209,20250602,2025-06-02,2025-06-02 00:00:00,2025-06,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1210,20250602,2025-06-02,2025-06-02 00:00:00,2025-06,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1245,20250602,2025-06-02,2025-06-02 00:00:00,2025-06,City Dental Clinic,Routine checkup copay,Healthcare & Pharmacy,4,Credit Card,2,DEBIT,83.9,83.9,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1250,20250602,2025-06-02,2025-06-02 12:45:00,2025-06,AMC Theatres,Movie tickets and snacks,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,23.9,23.9,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1216,20250604,2025-06-04,2025-06-04 00:00:00,2025-06,Whole Foods Market,Organic produce and pantry,Groceries,2,UPI,4,DEBIT,41.15,41.15,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1249,20250604,2025-06-04,2025-06-04 00:00:00,2025-06,AMC Theatres,Movie tickets and snacks,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,35.04,35.04,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1212,20250605,2025-06-05,2025-06-05 00:00:00,2025-06,Trader Joes #104,Weekly groceries,Groceries,2,UPI,4,DEBIT,106.62,106.62,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1235,20250605,2025-06-05,2025-06-05 00:00:00,2025-06,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Debit Card,3,DEBIT,50.37,50.37,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1237,20250605,2025-06-05,2025-06-05 00:00:00,2025-06,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Credit Card,2,DEBIT,44.45,44.45,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1222,20250606,2025-06-06,2025-06-06 00:00:00,2025-06,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Credit Card,2,DEBIT,30.98,30.98,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1223,20250606,2025-06-06,2025-06-06 00:00:00,2025-06,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,UPI,4,DEBIT,79.13,79.13,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1229,20250606,2025-06-06,2025-06-06 00:00:00,2025-06,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Debit Card,3,DEBIT,10.58,10.58,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1246,20250606,2025-06-06,2025-06-06 00:00:00,2025-06,Walgreens Health,Wellness and pharmacy,Healthcare & Pharmacy,4,Cash,5,DEBIT,34.92,34.92,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1244,20250607,2025-06-07,2025-06-07 00:00:00,2025-06,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Debit Card,3,DEBIT,66.86,66.86,SOURCE,N,N,Y,2025,6,Jun,2
+TXN-1231,20250608,2025-06-08,2025-06-08 00:00:00,2025-06,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Bank Transfer,1,DEBIT,45.0,45.0,SOURCE,N,N,Y,2025,6,Jun,2
+TXN-1224,20250609,2025-06-09,2025-06-09 00:00:00,2025-06,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Credit Card,2,DEBIT,15.54,15.54,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1242,20250609,2025-06-09,2025-06-09 00:00:00,2025-06,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Debit Card,3,DEBIT,127.43,127.43,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1215,20250609,2025-06-09,2025-06-09 20:16:00,2025-06,Trader Joes #104,Weekly groceries,Groceries,2,Credit Card,2,DEBIT,100.44,100.44,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1220,20250610,2025-06-10,2025-06-10 00:00:00,2025-06,Trader Joes #104,Weekly groceries,Groceries,2,Debit Card,3,DEBIT,101.67,101.67,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1234,20250610,2025-06-10,2025-06-10 00:00:00,2025-06,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Credit Card,2,DEBIT,58.71,58.71,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1219,20250612,2025-06-12,2025-06-12 00:00:00,2025-06,Trader Joes #104,Weekly groceries,Groceries,2,Debit Card,3,DEBIT,72.62,72.62,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1236,20250612,2025-06-12,2025-06-12 00:00:00,2025-06,Uber Trip,City ride share,Transport & Fuel,5,Debit Card,3,DEBIT,13.91,13.91,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1230,20250613,2025-06-13,2025-06-13 00:00:00,2025-06,City Water Works,Municipal water utility,Utilities & Internet,3,Credit Card,2,DEBIT,39.41,39.41,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1233,20250616,2025-06-16,2025-06-16 00:00:00,2025-06,City Water Works,Municipal water utility,Utilities & Internet,3,Credit Card,2,DEBIT,50.9,50.9,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1211,20250617,2025-06-17,2025-06-17 00:00:00,2025-06,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,152.94,152.94,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1240,20250617,2025-06-17,2025-06-17 00:00:00,2025-06,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Debit Card,3,DEBIT,148.81,148.81,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1243,20250617,2025-06-17,2025-06-17 18:46:00,2025-06,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Credit Card,2,DEBIT,80.78,80.78,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1238,20250620,2025-06-20,2025-06-20 00:00:00,2025-06,Uber Trip,City ride share,Transport & Fuel,5,Debit Card,3,DEBIT,25.0,25.0,RULE_MATCH,N,N,N,2025,6,Jun,2
+TXN-1239,20250620,2025-06-20,2025-06-20 00:00:00,2025-06,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Debit Card,3,DEBIT,37.58,37.58,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1214,20250621,2025-06-21,2025-06-21 00:00:00,2025-06,Costco Wholesale,Bulk household groceries,Groceries,2,UPI,4,DEBIT,181.05,181.05,RULE_MATCH,N,N,Y,2025,6,Jun,2
+TXN-1221,20250621,2025-06-21,2025-06-21 00:00:00,2025-06,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,58.5,58.5,SOURCE,N,N,Y,2025,6,Jun,2
+TXN-1227,20250621,2025-06-21,2025-06-21 00:00:00,2025-06,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,63.17,63.17,SOURCE,N,N,Y,2025,6,Jun,2
+TXN-1228,20250621,2025-06-21,2025-06-21 00:00:00,2025-06,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,48.77,48.77,SOURCE,N,N,Y,2025,6,Jun,2
+TXN-1225,20250621,2025-06-21,2025-06-21 10:37:00,2025-06,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Debit Card,3,DEBIT,46.25,46.25,SOURCE,N,N,Y,2025,6,Jun,2
+TXN-1213,20250622,2025-06-22,2025-06-22 00:00:00,2025-06,Whole Foods Market,Organic produce and pantry,Groceries,2,Credit Card,2,DEBIT,65.88,65.88,SOURCE,N,N,Y,2025,6,Jun,2
+TXN-1217,20250622,2025-06-22,2025-06-22 00:00:00,2025-06,Costco Wholesale,Bulk household groceries,Groceries,2,UPI,4,DEBIT,91.49,91.49,SOURCE,N,N,Y,2025,6,Jun,2
+TXN-1252,20250622,2025-06-22,2025-06-22 00:00:00,2025-06,Delta Air Lines,Domestic flight booking,Travel & Hotels,9,Credit Card,2,DEBIT,204.49,204.49,SOURCE,N,N,Y,2025,6,Jun,2
+TXN-1253,20250622,2025-06-22,2025-06-22 00:00:00,2025-06,Delta Air Lines,Domestic flight booking,Travel & Hotels,9,Credit Card,2,DEBIT,165.91,165.91,SOURCE,N,N,Y,2025,6,Jun,2
+TXN-1241,20250622,2025-06-22,2025-06-22 09:26:00,2025-06,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Credit Card,2,DEBIT,158.82,158.82,SOURCE,N,N,Y,2025,6,Jun,2
+TXN-1248,20250623,2025-06-23,2025-06-23 00:00:00,2025-06,AMC Theatres,Movie tickets and snacks,Entertainment & Subscriptions,8,UPI,4,DEBIT,38.92,38.92,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1254,20250625,2025-06-25,2025-06-25 00:00:00,2025-06,Amazon Marketplace,Order return refund,Shopping & Electronics,7,Credit Card,2,REFUND,48.5,-48.5,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1218,20250626,2025-06-26,2025-06-26 00:00:00,2025-06,Whole Foods Market,Organic produce and pantry,Groceries,2,Credit Card,2,DEBIT,53.61,53.61,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1247,20250626,2025-06-26,2025-06-26 00:00:00,2025-06,City Dental Clinic,Routine checkup copay,Healthcare & Pharmacy,4,Debit Card,3,DEBIT,90.76,90.76,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1226,20250627,2025-06-27,2025-06-27 00:00:00,2025-06,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,39.81,39.81,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1251,20250627,2025-06-27,2025-06-27 00:00:00,2025-06,Spotify Premium,Music subscription,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,11.99,11.99,SOURCE,N,N,N,2025,6,Jun,2
+TXN-1232,20250630,2025-06-30,2025-06-30 00:00:00,2025-06,City Water Works,Municipal water utility,Utilities & Internet,3,Credit Card,2,DEBIT,38.25,38.25,SOURCE,Y,N,N,2025,6,Jun,2
+TXN-1255,20250630,2025-06-30,2025-06-30 00:00:00,2025-06,ZARA Retail,Apparel size return,Shopping & Electronics,7,Credit Card,2,REFUND,62.0,-62.0,SOURCE,Y,N,N,2025,6,Jun,2
+TXN-1530,20250630,2025-06-30,2025-06-30 00:00:00,2025-06,CVS Pharmacy,Half-year medical refill,Healthcare & Pharmacy,4,Debit Card,3,DEBIT,29.9,29.9,RULE_MATCH,Y,N,N,2025,6,Jun,2
+TXN-1298,20250701,2025-07-01,2025-07-01 00:00:00,2025-07,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,UPI,4,DEBIT,42.06,42.06,RULE_MATCH,N,N,N,2025,7,Jul,3
+TXN-1256,20250702,2025-07-02,2025-07-02 00:00:00,2025-07,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1257,20250702,2025-07-02,2025-07-02 00:00:00,2025-07,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1270,20250702,2025-07-02,2025-07-02 00:00:00,2025-07,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Debit Card,3,DEBIT,14.98,14.98,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1274,20250702,2025-07-02,2025-07-02 00:00:00,2025-07,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Credit Card,2,DEBIT,20.07,20.07,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1287,20250702,2025-07-02,2025-07-02 00:00:00,2025-07,Uber Trip,City ride share,Transport & Fuel,5,Debit Card,3,DEBIT,29.52,29.52,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1271,20250704,2025-07-04,2025-07-04 00:00:00,2025-07,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,19.75,19.75,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1272,20250705,2025-07-05,2025-07-05 00:00:00,2025-07,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,15.85,15.85,RULE_MATCH,N,N,Y,2025,7,Jul,3
+TXN-1276,20250705,2025-07-05,2025-07-05 00:00:00,2025-07,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Debit Card,3,DEBIT,28.43,28.43,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1281,20250705,2025-07-05,2025-07-05 00:00:00,2025-07,Metro Power & Light,Monthly electricity bill,Utilities & Internet,3,Credit Card,2,DEBIT,96.75,96.75,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1264,20250706,2025-07-06,2025-07-06 00:00:00,2025-07,Trader Joes #104,Weekly groceries,Groceries,2,Credit Card,2,DEBIT,68.86,68.86,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1297,20250707,2025-07-07,2025-07-07 00:00:00,2025-07,Netflix.com,Monthly streaming plan,Entertainment & Subscriptions,8,UPI,4,DEBIT,15.99,15.99,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1273,20250709,2025-07-09,2025-07-09 00:00:00,2025-07,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,20.19,20.19,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1286,20250709,2025-07-09,2025-07-09 00:00:00,2025-07,Uber Trip,City ride share,Transport & Fuel,5,Debit Card,3,DEBIT,28.81,28.81,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1282,20250710,2025-07-10,2025-07-10 00:00:00,2025-07,FiberNet Broadband,High-speed internet plan,Utilities & Internet,3,Bank Transfer,1,DEBIT,65.0,65.0,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1266,20250710,2025-07-10,2025-07-10 10:25:00,2025-07,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Debit Card,3,DEBIT,19.29,19.29,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1293,20250711,2025-07-11,2025-07-11 00:00:00,2025-07,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Debit Card,3,DEBIT,76.28,76.28,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1275,20250712,2025-07-12,2025-07-12 00:00:00,2025-07,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Debit Card,3,DEBIT,15.73,15.73,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1268,20250712,2025-07-12,2025-07-12 14:44:00,2025-07,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Credit Card,2,DEBIT,34.48,34.48,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1290,20250713,2025-07-13,2025-07-13 00:00:00,2025-07,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Debit Card,3,DEBIT,171.5,171.5,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1284,20250714,2025-07-14,2025-07-14 00:00:00,2025-07,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,UPI,4,DEBIT,40.54,40.54,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1280,20250715,2025-07-15,2025-07-15 00:00:00,2025-07,Metro Power & Light,Monthly electricity bill,Utilities & Internet,3,Bank Transfer,1,DEBIT,126.31,126.31,RULE_MATCH,N,N,N,2025,7,Jul,3
+TXN-1288,20250716,2025-07-16,2025-07-16 00:00:00,2025-07,Uber Trip,City ride share,Transport & Fuel,5,Credit Card,2,DEBIT,35.58,35.58,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1258,20250718,2025-07-18,2025-07-18 00:00:00,2025-07,Whole Foods Market,Organic produce and pantry,Groceries,2,Debit Card,3,DEBIT,105.58,105.58,RULE_MATCH,N,N,N,2025,7,Jul,3
+TXN-1283,20250718,2025-07-18,2025-07-18 15:03:00,2025-07,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,UPI,4,DEBIT,57.22,57.22,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1260,20250719,2025-07-19,2025-07-19 00:00:00,2025-07,Costco Wholesale,Bulk household groceries,Groceries,2,UPI,4,DEBIT,177.85,177.85,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1265,20250719,2025-07-19,2025-07-19 00:00:00,2025-07,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Credit Card,2,DEBIT,38.5,38.5,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1263,20250720,2025-07-20,2025-07-20 00:00:00,2025-07,Whole Foods Market,Organic produce and pantry,Groceries,2,UPI,4,DEBIT,109.45,109.45,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1262,20250721,2025-07-21,2025-07-21 00:00:00,2025-07,Aldi Supermarket,Fresh food and dairy,Groceries,2,Debit Card,3,DEBIT,39.17,39.17,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1267,20250721,2025-07-21,2025-07-21 00:00:00,2025-07,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,UPI,4,DEBIT,9.36,9.36,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1269,20250722,2025-07-22,2025-07-22 00:00:00,2025-07,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Debit Card,3,DEBIT,20.67,20.67,RULE_MATCH,N,N,N,2025,7,Jul,3
+TXN-1289,20250724,2025-07-24,2025-07-24 00:00:00,2025-07,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Credit Card,2,DEBIT,59.6,59.6,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1292,20250724,2025-07-24,2025-07-24 00:00:00,2025-07,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Credit Card,2,DEBIT,48.47,48.47,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1295,20250724,2025-07-24,2025-07-24 00:00:00,2025-07,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Cash,5,DEBIT,23.94,23.94,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1294,20250725,2025-07-25,2025-07-25 00:00:00,2025-07,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Debit Card,3,DEBIT,233.47,233.47,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1259,20250726,2025-07-26,2025-07-26 00:00:00,2025-07,Aldi Supermarket,Fresh food and dairy,Groceries,2,Debit Card,3,DEBIT,84.2,84.2,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1279,20250726,2025-07-26,2025-07-26 00:00:00,2025-07,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Credit Card,2,DEBIT,11.96,11.96,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1285,20250726,2025-07-26,2025-07-26 00:00:00,2025-07,Uber Trip,City ride share,Transport & Fuel,5,UPI,4,DEBIT,13.5,13.5,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1291,20250726,2025-07-26,2025-07-26 00:00:00,2025-07,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Credit Card,2,DEBIT,130.91,130.91,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1277,20250727,2025-07-27,2025-07-27 00:00:00,2025-07,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Debit Card,3,DEBIT,11.74,11.74,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1278,20250727,2025-07-27,2025-07-27 00:00:00,2025-07,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,15.91,15.91,SOURCE,N,N,Y,2025,7,Jul,3
+TXN-1261,20250729,2025-07-29,2025-07-29 00:00:00,2025-07,Aldi Supermarket,Fresh food and dairy,Groceries,2,UPI,4,DEBIT,58.25,58.25,SOURCE,N,N,N,2025,7,Jul,3
+TXN-1296,20250731,2025-07-31,2025-07-31 00:00:00,2025-07,Netflix.com,Monthly streaming plan,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,15.99,15.99,RULE_MATCH,Y,N,N,2025,7,Jul,3
+TXN-1334,20250801,2025-08-01,2025-08-01 00:00:00,2025-08,Walgreens Health,Wellness and pharmacy,Healthcare & Pharmacy,4,Debit Card,3,DEBIT,20.85,20.85,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1299,20250802,2025-08-02,2025-08-02 00:00:00,2025-08,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1300,20250802,2025-08-02,2025-08-02 00:00:00,2025-08,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1302,20250803,2025-08-03,2025-08-03 00:00:00,2025-08,Aldi Supermarket,Fresh food and dairy,Groceries,2,Debit Card,3,DEBIT,55.54,55.54,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1317,20250803,2025-08-03,2025-08-03 00:00:00,2025-08,FiberNet Broadband,High-speed internet plan,Utilities & Internet,3,Bank Transfer,1,DEBIT,65.0,65.0,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1303,20250803,2025-08-03,2025-08-03 14:24:00,2025-08,Trader Joes #104,Weekly groceries,Groceries,2,Debit Card,3,DEBIT,73.31,73.31,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1329,20250804,2025-08-04,2025-08-04 00:00:00,2025-08,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Debit Card,3,DEBIT,122.69,122.69,RULE_MATCH,N,N,N,2025,8,Aug,3
+TXN-1338,20250805,2025-08-05,2025-08-05 00:00:00,2025-08,Airbnb Booking,Short stay lodging,Travel & Hotels,9,Credit Card,2,DEBIT,156.53,156.53,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1314,20250806,2025-08-06,2025-08-06 00:00:00,2025-08,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Debit Card,3,DEBIT,11.35,11.35,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1339,20250806,2025-08-06,2025-08-06 00:00:00,2025-08,Airbnb Booking,Short stay lodging,Travel & Hotels,9,Credit Card,2,DEBIT,125.43,125.43,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1305,20250808,2025-08-08,2025-08-08 00:00:00,2025-08,Trader Joes #104,Weekly groceries,Groceries,2,Debit Card,3,DEBIT,114.05,114.05,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1534,20250809,2025-08-09,2025-08-09 00:00:00,2025-08,CASH MEMO 4412,Unlabelled receipt,Uncategorized,10,Cash,5,DEBIT,27.0,27.0,FALLBACK,N,N,Y,2025,8,Aug,3
+TXN-1340,20250810,2025-08-10,2025-08-10 00:00:00,2025-08,Amazon Marketplace,Order return refund,Shopping & Electronics,7,Credit Card,2,REFUND,48.5,-48.5,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1321,20250811,2025-08-11,2025-08-11 00:00:00,2025-08,Uber Trip,City ride share,Transport & Fuel,5,Debit Card,3,DEBIT,33.23,33.23,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1335,20250811,2025-08-11,2025-08-11 00:00:00,2025-08,AMC Theatres,Movie tickets and snacks,Entertainment & Subscriptions,8,UPI,4,DEBIT,24.73,24.73,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1313,20250812,2025-08-12,2025-08-12 00:00:00,2025-08,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Credit Card,2,DEBIT,38.23,38.23,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1328,20250812,2025-08-12,2025-08-12 00:00:00,2025-08,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Credit Card,2,DEBIT,109.06,109.06,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1310,20250813,2025-08-13,2025-08-13 00:00:00,2025-08,DoorDash Order,Takeout food delivery,Dining & Coffee,6,UPI,4,DEBIT,18.89,18.89,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1319,20250815,2025-08-15,2025-08-15 00:00:00,2025-08,City Water Works,Municipal water utility,Utilities & Internet,3,Credit Card,2,DEBIT,48.31,48.31,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1320,20250816,2025-08-16,2025-08-16 13:11:00,2025-08,FiberNet Broadband,High-speed internet plan,Utilities & Internet,3,Credit Card,2,DEBIT,65.0,65.0,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1330,20250817,2025-08-17,2025-08-17 00:00:00,2025-08,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Debit Card,3,DEBIT,67.85,67.85,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1325,20250818,2025-08-18,2025-08-18 00:00:00,2025-08,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Credit Card,2,DEBIT,57.12,57.12,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1332,20250818,2025-08-18,2025-08-18 00:00:00,2025-08,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Debit Card,3,DEBIT,44.23,44.23,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1315,20250820,2025-08-20,2025-08-20 00:00:00,2025-08,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Credit Card,2,DEBIT,8.91,8.91,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1318,20250820,2025-08-20,2025-08-20 00:00:00,2025-08,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Credit Card,2,DEBIT,45.0,45.0,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1336,20250820,2025-08-20,2025-08-20 00:00:00,2025-08,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,UPI,4,DEBIT,24.56,24.56,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1333,20250821,2025-08-21,2025-08-21 00:00:00,2025-08,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Credit Card,2,DEBIT,35.36,35.36,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1308,20250822,2025-08-22,2025-08-22 00:00:00,2025-08,Aldi Supermarket,Fresh food and dairy,Groceries,2,UPI,4,DEBIT,47.9,47.9,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1322,20250822,2025-08-22,2025-08-22 00:00:00,2025-08,Uber Trip,City ride share,Transport & Fuel,5,UPI,4,DEBIT,12.7,12.7,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1337,20250822,2025-08-22,2025-08-22 10:20:00,2025-08,Netflix.com,Monthly streaming plan,Entertainment & Subscriptions,8,UPI,4,DEBIT,15.99,15.99,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1312,20250823,2025-08-23,2025-08-23 00:00:00,2025-08,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,UPI,4,DEBIT,14.31,14.31,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1324,20250823,2025-08-23,2025-08-23 00:00:00,2025-08,Uber Trip,City ride share,Transport & Fuel,5,Debit Card,3,DEBIT,21.8,21.8,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1309,20250824,2025-08-24,2025-08-24 00:00:00,2025-08,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Debit Card,3,DEBIT,20.93,20.93,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1307,20250825,2025-08-25,2025-08-25 00:00:00,2025-08,Whole Foods Market,Organic produce and pantry,Groceries,2,UPI,4,DEBIT,103.13,103.13,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1326,20250825,2025-08-25,2025-08-25 00:00:00,2025-08,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Debit Card,3,DEBIT,52.61,52.61,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1331,20250826,2025-08-26,2025-08-26 00:00:00,2025-08,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Credit Card,2,DEBIT,25.23,25.23,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1323,20250827,2025-08-27,2025-08-27 00:00:00,2025-08,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,UPI,4,DEBIT,56.26,56.26,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1304,20250828,2025-08-28,2025-08-28 00:00:00,2025-08,Aldi Supermarket,Fresh food and dairy,Groceries,2,UPI,4,DEBIT,75.06,75.06,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1306,20250829,2025-08-29,2025-08-29 00:00:00,2025-08,Costco Wholesale,Bulk household groceries,Groceries,2,Debit Card,3,DEBIT,150.81,150.81,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1316,20250829,2025-08-29,2025-08-29 00:00:00,2025-08,DoorDash Order,Takeout food delivery,Dining & Coffee,6,UPI,4,DEBIT,33.63,33.63,SOURCE,N,N,N,2025,8,Aug,3
+TXN-1301,20250830,2025-08-30,2025-08-30 00:00:00,2025-08,Trader Joes #104,Weekly groceries,Groceries,2,Credit Card,2,DEBIT,54.36,54.36,SOURCE,N,N,Y,2025,8,Aug,3
+TXN-1327,20250831,2025-08-31,2025-08-31 00:00:00,2025-08,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Debit Card,3,DEBIT,57.04,57.04,SOURCE,Y,N,Y,2025,8,Aug,3
+TXN-1311,20250831,2025-08-31,2025-08-31 14:27:00,2025-08,DoorDash Order,Takeout food delivery,Dining & Coffee,6,UPI,4,DEBIT,23.57,23.57,SOURCE,Y,N,Y,2025,8,Aug,3
+TXN-1358,20250901,2025-09-01,2025-09-01 00:00:00,2025-09,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,UPI,4,DEBIT,23.94,23.94,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1371,20250901,2025-09-01,2025-09-01 00:00:00,2025-09,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Debit Card,3,DEBIT,35.12,35.12,RULE_MATCH,N,N,N,2025,9,Sep,3
+TXN-1341,20250902,2025-09-02,2025-09-02 00:00:00,2025-09,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1342,20250902,2025-09-02,2025-09-02 00:00:00,2025-09,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1357,20250902,2025-09-02,2025-09-02 00:00:00,2025-09,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,UPI,4,DEBIT,13.73,13.73,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1344,20250902,2025-09-02,2025-09-02 12:14:00,2025-09,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,138.76,138.76,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1352,20250905,2025-09-05,2025-09-05 00:00:00,2025-09,Whole Foods Market,Organic produce and pantry,Groceries,2,UPI,4,DEBIT,103.76,103.76,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1361,20250905,2025-09-05,2025-09-05 00:00:00,2025-09,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Credit Card,2,DEBIT,10.95,10.95,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1363,20250905,2025-09-05,2025-09-05 14:49:00,2025-09,City Water Works,Municipal water utility,Utilities & Internet,3,Bank Transfer,1,DEBIT,48.27,48.27,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1376,20250906,2025-09-06,2025-09-06 00:00:00,2025-09,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Credit Card,2,DEBIT,96.79,96.79,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1380,20250908,2025-09-08,2025-09-08 00:00:00,2025-09,Netflix.com,Monthly streaming plan,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,15.99,15.99,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1381,20250908,2025-09-08,2025-09-08 00:00:00,2025-09,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,UPI,4,DEBIT,36.64,36.64,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1347,20250909,2025-09-09,2025-09-09 13:55:00,2025-09,Aldi Supermarket,Fresh food and dairy,Groceries,2,Debit Card,3,DEBIT,77.0,77.0,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1379,20250909,2025-09-09,2025-09-09 20:06:00,2025-09,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Debit Card,3,DEBIT,62.29,62.29,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1366,20250911,2025-09-11,2025-09-11 00:00:00,2025-09,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Credit Card,2,DEBIT,45.0,45.0,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1370,20250912,2025-09-12,2025-09-12 00:00:00,2025-09,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Debit Card,3,DEBIT,34.84,34.84,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1353,20250913,2025-09-13,2025-09-13 00:00:00,2025-09,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,UPI,4,DEBIT,18.5,18.5,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1372,20250914,2025-09-14,2025-09-14 00:00:00,2025-09,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,UPI,4,DEBIT,32.31,32.31,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1354,20250915,2025-09-15,2025-09-15 00:00:00,2025-09,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,UPI,4,DEBIT,63.61,63.61,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1369,20250917,2025-09-17,2025-09-17 00:00:00,2025-09,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Debit Card,3,DEBIT,61.63,61.63,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1373,20250917,2025-09-17,2025-09-17 00:00:00,2025-09,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Debit Card,3,DEBIT,61.28,61.28,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1382,20250917,2025-09-17,2025-09-17 00:00:00,2025-09,Netflix.com,Monthly streaming plan,Entertainment & Subscriptions,8,UPI,4,DEBIT,15.99,15.99,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1346,20250918,2025-09-18,2025-09-18 00:00:00,2025-09,Aldi Supermarket,Fresh food and dairy,Groceries,2,Debit Card,3,DEBIT,34.14,34.14,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1345,20250919,2025-09-19,2025-09-19 00:00:00,2025-09,Trader Joes #104,Weekly groceries,Groceries,2,Debit Card,3,DEBIT,106.33,106.33,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1364,20250920,2025-09-20,2025-09-20 00:00:00,2025-09,Metro Power & Light,Monthly electricity bill,Utilities & Internet,3,Credit Card,2,DEBIT,109.73,109.73,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1375,20250920,2025-09-20,2025-09-20 00:00:00,2025-09,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Credit Card,2,DEBIT,66.45,66.45,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1359,20250921,2025-09-21,2025-09-21 00:00:00,2025-09,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Debit Card,3,DEBIT,6.37,6.37,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1368,20250921,2025-09-21,2025-09-21 00:00:00,2025-09,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,UPI,4,DEBIT,53.98,53.98,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1378,20250921,2025-09-21,2025-09-21 00:00:00,2025-09,City Dental Clinic,Routine checkup copay,Healthcare & Pharmacy,4,Credit Card,2,DEBIT,79.14,79.14,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1343,20250922,2025-09-22,2025-09-22 00:00:00,2025-09,Aldi Supermarket,Fresh food and dairy,Groceries,2,Debit Card,3,DEBIT,70.61,70.61,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1350,20250923,2025-09-23,2025-09-23 00:00:00,2025-09,Costco Wholesale,Bulk household groceries,Groceries,2,Debit Card,3,DEBIT,142.27,142.27,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1362,20250923,2025-09-23,2025-09-23 00:00:00,2025-09,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,UPI,4,DEBIT,10.06,10.06,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1374,20250923,2025-09-23,2025-09-23 00:00:00,2025-09,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Credit Card,2,DEBIT,230.92,230.92,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1360,20250924,2025-09-24,2025-09-24 00:00:00,2025-09,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,UPI,4,DEBIT,48.3,48.3,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1377,20250924,2025-09-24,2025-09-24 00:00:00,2025-09,Walgreens Health,Wellness and pharmacy,Healthcare & Pharmacy,4,Cash,5,DEBIT,45.17,45.17,RULE_MATCH,N,N,N,2025,9,Sep,3
+TXN-1351,20250925,2025-09-25,2025-09-25 00:00:00,2025-09,Whole Foods Market,Organic produce and pantry,Groceries,2,Debit Card,3,DEBIT,111.26,111.26,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1348,20250926,2025-09-26,2025-09-26 00:00:00,2025-09,Whole Foods Market,Organic produce and pantry,Groceries,2,UPI,4,DEBIT,92.2,92.2,SOURCE,N,N,N,2025,9,Sep,3
+TXN-1349,20250926,2025-09-26,2025-09-26 00:00:00,2025-09,Whole Foods Market,Organic produce and pantry,Groceries,2,Debit Card,3,DEBIT,52.18,52.18,RULE_MATCH,N,N,N,2025,9,Sep,3
+TXN-1356,20250927,2025-09-27,2025-09-27 12:21:00,2025-09,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,62.08,62.08,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1355,20250928,2025-09-28,2025-09-28 00:00:00,2025-09,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,UPI,4,DEBIT,61.51,61.51,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1367,20250928,2025-09-28,2025-09-28 00:00:00,2025-09,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,UPI,4,DEBIT,58.52,58.52,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1365,20250928,2025-09-28,2025-09-28 11:05:00,2025-09,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Credit Card,2,DEBIT,45.0,45.0,SOURCE,N,N,Y,2025,9,Sep,3
+TXN-1385,20251001,2025-10-01,2025-10-01 00:00:00,2025-10,Aldi Supermarket,Fresh food and dairy,Groceries,2,Credit Card,2,DEBIT,45.5,45.5,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1412,20251001,2025-10-01,2025-10-01 00:00:00,2025-10,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,UPI,4,DEBIT,53.73,53.73,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1383,20251002,2025-10-02,2025-10-02 00:00:00,2025-10,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1395,20251002,2025-10-02,2025-10-02 00:00:00,2025-10,DoorDash Order,Takeout food delivery,Dining & Coffee,6,UPI,4,DEBIT,43.7,43.7,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1396,20251002,2025-10-02,2025-10-02 00:00:00,2025-10,DoorDash Order,Takeout food delivery,Dining & Coffee,6,UPI,4,DEBIT,25.81,25.81,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1400,20251002,2025-10-02,2025-10-02 00:00:00,2025-10,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Credit Card,2,DEBIT,7.26,7.26,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1384,20251002,2025-10-02,2025-10-02 09:15:00,2025-10,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1424,20251002,2025-10-02,2025-10-02 09:21:00,2025-10,Spotify Premium,Music subscription,Entertainment & Subscriptions,8,UPI,4,DEBIT,11.99,11.99,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1398,20251005,2025-10-05,2025-10-05 00:00:00,2025-10,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Debit Card,3,DEBIT,15.71,15.71,SOURCE,N,N,Y,2025,10,Oct,4
+TXN-1410,20251006,2025-10-06,2025-10-06 00:00:00,2025-10,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,Credit Card,2,DEBIT,45.9,45.9,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1393,20251006,2025-10-06,2025-10-06 15:29:00,2025-10,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,UPI,4,DEBIT,8.8,8.8,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1419,20251007,2025-10-07,2025-10-07 00:00:00,2025-10,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Debit Card,3,DEBIT,58.22,58.22,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1387,20251008,2025-10-08,2025-10-08 00:00:00,2025-10,Trader Joes #104,Weekly groceries,Groceries,2,UPI,4,DEBIT,94.78,94.78,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1415,20251008,2025-10-08,2025-10-08 00:00:00,2025-10,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,Credit Card,2,DEBIT,53.14,53.14,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1403,20251009,2025-10-09,2025-10-09 00:00:00,2025-10,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Debit Card,3,DEBIT,9.9,9.9,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1425,20251010,2025-10-10,2025-10-10 00:00:00,2025-10,AMC Theatres,Movie tickets and snacks,Entertainment & Subscriptions,8,UPI,4,DEBIT,23.19,23.19,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1422,20251011,2025-10-11,2025-10-11 12:06:00,2025-10,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Cash,5,DEBIT,18.01,18.01,SOURCE,N,N,Y,2025,10,Oct,4
+TXN-1423,20251011,2025-10-11,2025-10-11 17:39:00,2025-10,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Cash,5,DEBIT,62.23,62.23,SOURCE,N,N,Y,2025,10,Oct,4
+TXN-1413,20251012,2025-10-12,2025-10-12 00:00:00,2025-10,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Credit Card,2,DEBIT,45.08,45.08,SOURCE,N,N,Y,2025,10,Oct,4
+TXN-1404,20251013,2025-10-13,2025-10-13 00:00:00,2025-10,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Debit Card,3,DEBIT,9.27,9.27,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1405,20251013,2025-10-13,2025-10-13 00:00:00,2025-10,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,UPI,4,DEBIT,39.15,39.15,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1391,20251014,2025-10-14,2025-10-14 00:00:00,2025-10,Trader Joes #104,Weekly groceries,Groceries,2,UPI,4,DEBIT,61.65,61.65,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1426,20251014,2025-10-14,2025-10-14 00:00:00,2025-10,Netflix.com,Monthly streaming plan,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,15.99,15.99,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1392,20251015,2025-10-15,2025-10-15 00:00:00,2025-10,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Credit Card,2,DEBIT,41.29,41.29,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1394,20251015,2025-10-15,2025-10-15 00:00:00,2025-10,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,43.28,43.28,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1407,20251018,2025-10-18,2025-10-18 00:00:00,2025-10,City Water Works,Municipal water utility,Utilities & Internet,3,Credit Card,2,DEBIT,50.35,50.35,RULE_MATCH,N,N,Y,2025,10,Oct,4
+TXN-1535,20251019,2025-10-19,2025-10-19 00:00:00,2025-10,CORNER MART XYZ,Quick stop purchase,Uncategorized,10,Debit Card,3,DEBIT,14.2,14.2,FALLBACK,N,N,Y,2025,10,Oct,4
+TXN-1402,20251020,2025-10-20,2025-10-20 00:00:00,2025-10,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Credit Card,2,DEBIT,8.08,8.08,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1417,20251021,2025-10-21,2025-10-21 00:00:00,2025-10,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Debit Card,3,DEBIT,109.3,109.3,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1418,20251021,2025-10-21,2025-10-21 00:00:00,2025-10,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Credit Card,2,DEBIT,98.95,98.95,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1427,20251021,2025-10-21,2025-10-21 00:00:00,2025-10,Spotify Premium,Music subscription,Entertainment & Subscriptions,8,UPI,4,DEBIT,11.99,11.99,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1401,20251022,2025-10-22,2025-10-22 00:00:00,2025-10,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,14.31,14.31,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1389,20251023,2025-10-23,2025-10-23 00:00:00,2025-10,Whole Foods Market,Organic produce and pantry,Groceries,2,Credit Card,2,DEBIT,38.64,38.64,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1409,20251023,2025-10-23,2025-10-23 00:00:00,2025-10,Metro Power & Light,Monthly electricity bill,Utilities & Internet,3,Credit Card,2,DEBIT,141.7,141.7,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1390,20251024,2025-10-24,2025-10-24 00:00:00,2025-10,Aldi Supermarket,Fresh food and dairy,Groceries,2,UPI,4,DEBIT,33.73,33.73,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1397,20251024,2025-10-24,2025-10-24 00:00:00,2025-10,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Credit Card,2,DEBIT,20.84,20.84,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1420,20251024,2025-10-24,2025-10-24 00:00:00,2025-10,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Credit Card,2,DEBIT,119.38,119.38,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1386,20251025,2025-10-25,2025-10-25 00:00:00,2025-10,Aldi Supermarket,Fresh food and dairy,Groceries,2,Credit Card,2,DEBIT,71.95,71.95,SOURCE,N,N,Y,2025,10,Oct,4
+TXN-1406,20251026,2025-10-26,2025-10-26 00:00:00,2025-10,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Credit Card,2,DEBIT,9.25,9.25,SOURCE,N,N,Y,2025,10,Oct,4
+TXN-1421,20251026,2025-10-26,2025-10-26 00:00:00,2025-10,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Credit Card,2,DEBIT,97.89,97.89,SOURCE,N,N,Y,2025,10,Oct,4
+TXN-1414,20251026,2025-10-26,2025-10-26 18:31:00,2025-10,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Debit Card,3,DEBIT,48.18,48.18,SOURCE,N,N,Y,2025,10,Oct,4
+TXN-1388,20251028,2025-10-28,2025-10-28 00:00:00,2025-10,Aldi Supermarket,Fresh food and dairy,Groceries,2,Debit Card,3,DEBIT,46.45,46.45,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1399,20251030,2025-10-30,2025-10-30 00:00:00,2025-10,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,UPI,4,DEBIT,38.96,38.96,RULE_MATCH,N,N,N,2025,10,Oct,4
+TXN-1411,20251030,2025-10-30,2025-10-30 00:00:00,2025-10,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,UPI,4,DEBIT,53.06,53.06,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1428,20251030,2025-10-30,2025-10-30 00:00:00,2025-10,Amazon Marketplace,Order return refund,Shopping & Electronics,7,Credit Card,2,REFUND,48.5,-48.5,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1408,20251030,2025-10-30,2025-10-30 21:54:00,2025-10,City Water Works,Municipal water utility,Utilities & Internet,3,Credit Card,2,DEBIT,35.47,35.47,SOURCE,N,N,N,2025,10,Oct,4
+TXN-1416,20251031,2025-10-31,2025-10-31 00:00:00,2025-10,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Debit Card,3,DEBIT,44.96,44.96,SOURCE,Y,N,N,2025,10,Oct,4
+TXN-1454,20251101,2025-11-01,2025-11-01 00:00:00,2025-11,Metro Power & Light,Monthly electricity bill,Utilities & Internet,3,Credit Card,2,DEBIT,142.89,142.89,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1468,20251101,2025-11-01,2025-11-01 00:00:00,2025-11,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Credit Card,2,DEBIT,81.4,81.4,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1429,20251102,2025-11-02,2025-11-02 00:00:00,2025-11,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1430,20251102,2025-11-02,2025-11-02 00:00:00,2025-11,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1441,20251102,2025-11-02,2025-11-02 00:00:00,2025-11,Aldi Supermarket,Fresh food and dairy,Groceries,2,Credit Card,2,DEBIT,52.18,52.18,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1432,20251103,2025-11-03,2025-11-03 00:00:00,2025-11,Trader Joes #104,Weekly groceries,Groceries,2,Debit Card,3,DEBIT,109.08,109.08,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1435,20251104,2025-11-04,2025-11-04 00:00:00,2025-11,Whole Foods Market,Organic produce and pantry,Groceries,2,Debit Card,3,DEBIT,49.35,49.35,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1460,20251104,2025-11-04,2025-11-04 00:00:00,2025-11,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,Debit Card,3,DEBIT,52.41,52.41,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1439,20251105,2025-11-05,2025-11-05 00:00:00,2025-11,Whole Foods Market,Organic produce and pantry,Groceries,2,Debit Card,3,DEBIT,83.36,83.36,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1477,20251106,2025-11-06,2025-11-06 00:00:00,2025-11,AMC Theatres,Movie tickets and snacks,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,33.91,33.91,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1456,20251107,2025-11-07,2025-11-07 00:00:00,2025-11,City Water Works,Municipal water utility,Utilities & Internet,3,Credit Card,2,DEBIT,47.31,47.31,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1464,20251107,2025-11-07,2025-11-07 00:00:00,2025-11,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Credit Card,2,DEBIT,113.85,113.85,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1476,20251107,2025-11-07,2025-11-07 00:00:00,2025-11,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,UPI,4,DEBIT,51.11,51.11,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1471,20251108,2025-11-08,2025-11-08 00:00:00,2025-11,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Credit Card,2,DEBIT,162.84,162.84,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1431,20251109,2025-11-09,2025-11-09 00:00:00,2025-11,Trader Joes #104,Weekly groceries,Groceries,2,UPI,4,DEBIT,63.86,63.86,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1462,20251109,2025-11-09,2025-11-09 00:00:00,2025-11,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,Debit Card,3,DEBIT,49.64,49.64,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1451,20251109,2025-11-09,2025-11-09 18:26:00,2025-11,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,UPI,4,DEBIT,16.89,16.89,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1434,20251110,2025-11-10,2025-11-10 00:00:00,2025-11,Aldi Supermarket,Fresh food and dairy,Groceries,2,UPI,4,DEBIT,82.17,82.17,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1478,20251112,2025-11-12,2025-11-12 00:00:00,2025-11,Amazon Marketplace,Order return refund,Shopping & Electronics,7,Credit Card,2,REFUND,48.5,-48.5,RULE_MATCH,N,N,N,2025,11,Nov,4
+TXN-1448,20251113,2025-11-13,2025-11-13 00:00:00,2025-11,DoorDash Order,Takeout food delivery,Dining & Coffee,6,UPI,4,DEBIT,21.72,21.72,RULE_MATCH,N,N,N,2025,11,Nov,4
+TXN-1450,20251113,2025-11-13,2025-11-13 00:00:00,2025-11,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Credit Card,2,DEBIT,14.47,14.47,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1469,20251113,2025-11-13,2025-11-13 00:00:00,2025-11,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Debit Card,3,DEBIT,65.77,65.77,RULE_MATCH,N,N,N,2025,11,Nov,4
+TXN-1479,20251113,2025-11-13,2025-11-13 00:00:00,2025-11,ZARA Retail,Apparel size return,Shopping & Electronics,7,Credit Card,2,REFUND,62.0,-62.0,RULE_MATCH,N,N,N,2025,11,Nov,4
+TXN-1436,20251114,2025-11-14,2025-11-14 00:00:00,2025-11,Trader Joes #104,Weekly groceries,Groceries,2,Credit Card,2,DEBIT,78.14,78.14,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1467,20251114,2025-11-14,2025-11-14 00:00:00,2025-11,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Debit Card,3,DEBIT,38.43,38.43,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1475,20251114,2025-11-14,2025-11-14 00:00:00,2025-11,Spotify Premium,Music subscription,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,11.99,11.99,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1463,20251116,2025-11-16,2025-11-16 00:00:00,2025-11,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Credit Card,2,DEBIT,48.01,48.01,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1465,20251116,2025-11-16,2025-11-16 00:00:00,2025-11,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Credit Card,2,DEBIT,163.09,163.09,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1449,20251118,2025-11-18,2025-11-18 13:22:00,2025-11,DoorDash Order,Takeout food delivery,Dining & Coffee,6,UPI,4,DEBIT,22.91,22.91,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1466,20251119,2025-11-19,2025-11-19 00:00:00,2025-11,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Debit Card,3,DEBIT,69.06,69.06,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1452,20251121,2025-11-21,2025-11-21 00:00:00,2025-11,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,Debit Card,3,DEBIT,19.91,19.91,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1472,20251121,2025-11-21,2025-11-21 00:00:00,2025-11,City Dental Clinic,Routine checkup copay,Healthcare & Pharmacy,4,Cash,5,DEBIT,73.14,73.14,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1461,20251121,2025-11-21,2025-11-21 09:14:00,2025-11,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,UPI,4,DEBIT,48.55,48.55,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1455,20251122,2025-11-22,2025-11-22 00:00:00,2025-11,City Water Works,Municipal water utility,Utilities & Internet,3,Credit Card,2,DEBIT,33.28,33.28,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1457,20251122,2025-11-22,2025-11-22 00:00:00,2025-11,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,UPI,4,DEBIT,45.25,45.25,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1473,20251122,2025-11-22,2025-11-22 00:00:00,2025-11,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Cash,5,DEBIT,59.15,59.15,RULE_MATCH,N,N,Y,2025,11,Nov,4
+TXN-1442,20251123,2025-11-23,2025-11-23 00:00:00,2025-11,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,159.57,159.57,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1446,20251123,2025-11-23,2025-11-23 00:00:00,2025-11,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Credit Card,2,DEBIT,43.97,43.97,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1474,20251123,2025-11-23,2025-11-23 10:13:00,2025-11,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,UPI,4,DEBIT,47.8,47.8,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1458,20251124,2025-11-24,2025-11-24 08:37:00,2025-11,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Credit Card,2,DEBIT,49.83,49.83,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1445,20251124,2025-11-24,2025-11-24 15:48:00,2025-11,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,16.75,16.75,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1444,20251125,2025-11-25,2025-11-25 00:00:00,2025-11,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,13.04,13.04,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1433,20251127,2025-11-27,2025-11-27 00:00:00,2025-11,Aldi Supermarket,Fresh food and dairy,Groceries,2,Debit Card,3,DEBIT,85.94,85.94,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1443,20251127,2025-11-27,2025-11-27 00:00:00,2025-11,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Debit Card,3,DEBIT,68.63,68.63,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1447,20251127,2025-11-27,2025-11-27 00:00:00,2025-11,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,6,UPI,4,DEBIT,11.85,11.85,RULE_MATCH,N,N,N,2025,11,Nov,4
+TXN-1440,20251128,2025-11-28,2025-11-28 00:00:00,2025-11,Costco Wholesale,Bulk household groceries,Groceries,2,UPI,4,DEBIT,119.39,119.39,SOURCE,N,N,N,2025,11,Nov,4
+TXN-1470,20251129,2025-11-29,2025-11-29 00:00:00,2025-11,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Debit Card,3,DEBIT,69.53,69.53,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1453,20251129,2025-11-29,2025-11-29 14:54:00,2025-11,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Credit Card,2,DEBIT,45.0,45.0,SOURCE,N,N,Y,2025,11,Nov,4
+TXN-1437,20251130,2025-11-30,2025-11-30 00:00:00,2025-11,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,165.73,165.73,RULE_MATCH,Y,N,Y,2025,11,Nov,4
+TXN-1438,20251130,2025-11-30,2025-11-30 00:00:00,2025-11,Aldi Supermarket,Fresh food and dairy,Groceries,2,Credit Card,2,DEBIT,75.19,75.19,SOURCE,Y,N,Y,2025,11,Nov,4
+TXN-1459,20251130,2025-11-30,2025-11-30 00:00:00,2025-11,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Credit Card,2,DEBIT,44.2,44.2,SOURCE,Y,N,Y,2025,11,Nov,4
+TXN-1484,20251201,2025-12-01,2025-12-01 00:00:00,2025-12,Trader Joes #104,Weekly groceries,Groceries,2,UPI,4,DEBIT,97.06,97.06,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1480,20251202,2025-12-02,2025-12-02 00:00:00,2025-12,Oakwood Apartments,Monthly apartment rent,Housing & Rent,1,Bank Transfer,1,DEBIT,1350.0,1350.0,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1481,20251202,2025-12-02,2025-12-02 00:00:00,2025-12,City Property HOA,Monthly maintenance fee,Housing & Rent,1,Bank Transfer,1,DEBIT,85.0,85.0,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1494,20251202,2025-12-02,2025-12-02 00:00:00,2025-12,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,UPI,4,DEBIT,62.22,62.22,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1500,20251202,2025-12-02,2025-12-02 00:00:00,2025-12,Metro Power & Light,Monthly electricity bill,Utilities & Internet,3,Credit Card,2,DEBIT,113.02,113.02,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1518,20251202,2025-12-02,2025-12-02 10:59:00,2025-12,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Credit Card,2,DEBIT,31.42,31.42,RULE_MATCH,N,N,N,2025,12,Dec,4
+TXN-1512,20251204,2025-12-04,2025-12-04 00:00:00,2025-12,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Debit Card,3,DEBIT,100.15,100.15,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1492,20251205,2025-12-05,2025-12-05 00:00:00,2025-12,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,17.38,17.38,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1488,20251206,2025-12-06,2025-12-06 00:00:00,2025-12,Aldi Supermarket,Fresh food and dairy,Groceries,2,UPI,4,DEBIT,74.75,74.75,SOURCE,N,N,Y,2025,12,Dec,4
+TXN-1501,20251207,2025-12-07,2025-12-07 00:00:00,2025-12,Uber Trip,City ride share,Transport & Fuel,5,UPI,4,DEBIT,34.16,34.16,SOURCE,N,N,Y,2025,12,Dec,4
+TXN-1521,20251207,2025-12-07,2025-12-07 00:00:00,2025-12,AMC Theatres,Movie tickets and snacks,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,34.73,34.73,SOURCE,N,N,Y,2025,12,Dec,4
+TXN-1506,20251209,2025-12-09,2025-12-09 00:00:00,2025-12,Uber Trip,City ride share,Transport & Fuel,5,Debit Card,3,DEBIT,37.23,37.23,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1517,20251209,2025-12-09,2025-12-09 00:00:00,2025-12,Walgreens Health,Wellness and pharmacy,Healthcare & Pharmacy,4,Cash,5,DEBIT,17.59,17.59,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1511,20251210,2025-12-10,2025-12-10 00:00:00,2025-12,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Debit Card,3,DEBIT,38.18,38.18,RULE_MATCH,N,N,N,2025,12,Dec,4
+TXN-1516,20251210,2025-12-10,2025-12-10 00:00:00,2025-12,CVS Pharmacy,Prescription and OTC meds,Healthcare & Pharmacy,4,Debit Card,3,DEBIT,67.11,67.11,RULE_MATCH,N,N,N,2025,12,Dec,4
+TXN-1536,20251211,2025-12-11,2025-12-11 00:00:00,2025-12,GIFT BAZAAR STALL,Holiday craft fair,Uncategorized,10,Cash,5,DEBIT,32.0,32.0,FALLBACK,N,N,N,2025,12,Dec,4
+TXN-1498,20251211,2025-12-11,2025-12-11 16:49:00,2025-12,T-Mobile Wireless,Mobile phone plan,Utilities & Internet,3,Bank Transfer,1,DEBIT,45.0,45.0,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1496,20251213,2025-12-13,2025-12-13 00:00:00,2025-12,Starbucks #412,Morning latte and pastry,Dining & Coffee,6,Debit Card,3,DEBIT,11.35,11.35,RULE_MATCH,N,N,Y,2025,12,Dec,4
+TXN-1505,20251213,2025-12-13,2025-12-13 00:00:00,2025-12,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,Debit Card,3,DEBIT,50.97,50.97,SOURCE,N,N,Y,2025,12,Dec,4
+TXN-1523,20251213,2025-12-13,2025-12-13 00:00:00,2025-12,Marriott Courtyard,Weekend hotel stay,Travel & Hotels,9,Credit Card,2,DEBIT,238.95,238.95,SOURCE,N,N,Y,2025,12,Dec,4
+TXN-1525,20251213,2025-12-13,2025-12-13 00:00:00,2025-12,Amazon Marketplace,Order return refund,Shopping & Electronics,7,Credit Card,2,REFUND,48.5,-48.5,SOURCE,N,N,Y,2025,12,Dec,4
+TXN-1526,20251215,2025-12-15,2025-12-15 00:00:00,2025-12,ZARA Retail,Apparel size return,Shopping & Electronics,7,Credit Card,2,REFUND,62.0,-62.0,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1495,20251215,2025-12-15,2025-12-15 09:54:00,2025-12,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Credit Card,2,DEBIT,32.95,32.95,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1513,20251217,2025-12-17,2025-12-17 00:00:00,2025-12,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Debit Card,3,DEBIT,96.89,96.89,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1520,20251218,2025-12-18,2025-12-18 00:00:00,2025-12,Steam Games,Digital game purchase,Entertainment & Subscriptions,8,UPI,4,DEBIT,23.67,23.67,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1503,20251222,2025-12-22,2025-12-22 00:00:00,2025-12,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,UPI,4,DEBIT,33.77,33.77,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1508,20251222,2025-12-22,2025-12-22 00:00:00,2025-12,Best Buy Electronics,Computer accessories,Shopping & Electronics,7,Debit Card,3,DEBIT,176.11,176.11,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1522,20251222,2025-12-22,2025-12-22 00:00:00,2025-12,Netflix.com,Monthly streaming plan,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,15.99,15.99,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1487,20251223,2025-12-23,2025-12-23 00:00:00,2025-12,Whole Foods Market,Organic produce and pantry,Groceries,2,Credit Card,2,DEBIT,116.47,116.47,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1491,20251223,2025-12-23,2025-12-23 00:00:00,2025-12,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Debit Card,3,DEBIT,20.86,20.86,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1490,20251225,2025-12-25,2025-12-25 00:00:00,2025-12,DoorDash Order,Takeout food delivery,Dining & Coffee,6,Debit Card,3,DEBIT,39.71,39.71,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1509,20251225,2025-12-25,2025-12-25 00:00:00,2025-12,Amazon Marketplace,Household and tech items,Shopping & Electronics,7,Debit Card,3,DEBIT,90.69,90.69,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1502,20251225,2025-12-25,2025-12-25 14:02:00,2025-12,Shell Fuel Station,Gasoline refill,Transport & Fuel,5,UPI,4,DEBIT,59.95,59.95,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1499,20251225,2025-12-25,2025-12-25 18:14:00,2025-12,Metro Power & Light,Monthly electricity bill,Utilities & Internet,3,Credit Card,2,DEBIT,82.14,82.14,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1510,20251226,2025-12-26,2025-12-26 00:00:00,2025-12,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Debit Card,3,DEBIT,47.8,47.8,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1524,20251226,2025-12-26,2025-12-26 00:00:00,2025-12,Airbnb Booking,Short stay lodging,Travel & Hotels,9,Credit Card,2,DEBIT,163.55,163.55,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1519,20251226,2025-12-26,2025-12-26 19:20:00,2025-12,Netflix.com,Monthly streaming plan,Entertainment & Subscriptions,8,Credit Card,2,DEBIT,15.99,15.99,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1507,20251227,2025-12-27,2025-12-27 00:00:00,2025-12,Metro Transit Pass,Monthly commuter pass,Transport & Fuel,5,Credit Card,2,DEBIT,53.61,53.61,SOURCE,N,N,Y,2025,12,Dec,4
+TXN-1486,20251227,2025-12-27,2025-12-27 14:44:00,2025-12,Costco Wholesale,Bulk household groceries,Groceries,2,Debit Card,3,DEBIT,170.07,170.07,SOURCE,N,N,Y,2025,12,Dec,4
+TXN-1493,20251228,2025-12-28,2025-12-28 00:00:00,2025-12,DoorDash Order,Takeout food delivery,Dining & Coffee,6,UPI,4,DEBIT,32.88,32.88,SOURCE,N,N,Y,2025,12,Dec,4
+TXN-1483,20251228,2025-12-28,2025-12-28 08:54:00,2025-12,Whole Foods Market,Organic produce and pantry,Groceries,2,Debit Card,3,DEBIT,59.12,59.12,SOURCE,N,N,Y,2025,12,Dec,4
+TXN-1482,20251229,2025-12-29,2025-12-29 00:00:00,2025-12,Trader Joes #104,Weekly groceries,Groceries,2,Debit Card,3,DEBIT,61.19,61.19,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1485,20251229,2025-12-29,2025-12-29 00:00:00,2025-12,Costco Wholesale,Bulk household groceries,Groceries,2,Credit Card,2,DEBIT,122.26,122.26,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1497,20251229,2025-12-29,2025-12-29 00:00:00,2025-12,Olive Garden Bistro,Weekend dinner,Dining & Coffee,6,Credit Card,2,DEBIT,47.1,47.1,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1489,20251230,2025-12-30,2025-12-30 15:07:00,2025-12,Blue Bottle Coffee,Espresso beans and coffee,Dining & Coffee,6,Credit Card,2,DEBIT,22.31,22.31,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1504,20251230,2025-12-30,2025-12-30 16:49:00,2025-12,Chevron Gas #29,Fuel purchase,Transport & Fuel,5,Credit Card,2,DEBIT,55.79,55.79,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1515,20251230,2025-12-30,2025-12-30 18:45:00,2025-12,Target Store #88,Home supplies and apparel,Shopping & Electronics,7,Credit Card,2,DEBIT,88.86,88.86,SOURCE,N,N,N,2025,12,Dec,4
+TXN-1514,20251231,2025-12-31,2025-12-31 00:00:00,2025-12,ZARA Retail,Seasonal clothing,Shopping & Electronics,7,Debit Card,3,DEBIT,66.76,66.76,SOURCE,Y,N,N,2025,12,Dec,4
+TXN-1531,20251231,2025-12-31,2025-12-31 23:59:45,2025-12,Amazon Marketplace,Year-end order,Shopping & Electronics,7,Credit Card,2,DEBIT,74.0,74.0,SOURCE,Y,Y,N,2025,12,Dec,4

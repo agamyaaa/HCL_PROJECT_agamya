@@ -1,0 +1,6 @@
+payment_method_id,method_name,instrument_type
+1,Bank Transfer,Electronic
+2,Credit Card,Card
+3,Debit Card,Card
+4,UPI,Digital Wallet
+5,Cash,Physical

@@ -1,0 +1,9 @@
+txn_id,txn_date,merchant,description,raw_category,payment_method,txn_type,amount,quarantine_reason,raw_row_index
+TXN-1011,30/01/2025,Chipotle Mexican Grill,Lunch bowl,Dining & Coffee,Debit Card,DEBIT,19.04,DUPLICATE_TXN_ID,537
+TXN-1046,2025-02-26,Costco Wholesale,Bulk household groceries,Groceries,UPI,DEBIT,165.22,DUPLICATE_TXN_ID,538
+TXN-1121,2025-04-02,Oakwood Apartments,Monthly apartment rent,Housing & Rent,Bank Transfer,DEBIT,1350.00,DUPLICATE_TXN_ID,539
+TXN-1211,2025-06-17,Costco Wholesale,Bulk household groceries,Groceries,Credit Card,DEBIT,152.94,DUPLICATE_TXN_ID,540
+TXN-1331,26/08/2025,Amazon Marketplace,Household and tech items,Shopping & Electronics,Credit Card,DEBIT,25.23,DUPLICATE_TXN_ID,541
+TXN-1537,INVALID_DATE,Shell Fuel Station,Corrupt date export,Transport & Fuel,Credit Card,DEBIT,40.00,INVALID_DATE,542
+TXN-1538,2025-07-15,Target Store #88,Missing amount field,Shopping & Electronics,Debit Card,DEBIT,,INVALID_AMOUNT,543
+TXN-1539,2025-09-12,Whole Foods Market,Non-numeric amount string,Groceries,Credit Card,DEBIT,ERR_NAN,INVALID_AMOUNT,544

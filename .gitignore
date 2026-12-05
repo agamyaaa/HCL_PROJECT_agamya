@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# SQLite temporary verification db
+data/processed/*.db
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Power BI local cache
+powerbi/.pbi/localSettings.json

@@ -1,0 +1,13 @@
+[project]
+name = "personal-expense-tracker-bi"
+version = "1.0.0"
+description = "Personal Expense Tracker and Budget Dashboard (Python, Oracle SQL/PLSQL, Power BI)"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]

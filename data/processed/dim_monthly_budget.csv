@@ -1,0 +1,109 @@
+budget_id,billing_month,category_id,category_name,budget_limit,warning_threshold_pct
+1,2025-01,1,Housing & Rent,1500.0,85
+2,2025-01,2,Groceries,880.0,85
+3,2025-01,6,Dining & Coffee,335.0,85
+4,2025-01,3,Utilities & Internet,280.0,85
+5,2025-01,5,Transport & Fuel,310.0,85
+6,2025-01,7,Shopping & Electronics,520.0,85
+7,2025-01,4,Healthcare & Pharmacy,190.0,85
+8,2025-01,8,Entertainment & Subscriptions,130.0,85
+9,2025-01,9,Travel & Hotels,320.0,85
+10,2025-02,1,Housing & Rent,1500.0,85
+11,2025-02,2,Groceries,880.0,85
+12,2025-02,6,Dining & Coffee,335.0,85
+13,2025-02,3,Utilities & Internet,280.0,85
+14,2025-02,5,Transport & Fuel,310.0,85
+15,2025-02,7,Shopping & Electronics,520.0,85
+16,2025-02,4,Healthcare & Pharmacy,190.0,85
+17,2025-02,8,Entertainment & Subscriptions,130.0,85
+18,2025-02,9,Travel & Hotels,320.0,85
+19,2025-03,1,Housing & Rent,1500.0,85
+20,2025-03,2,Groceries,880.0,85
+21,2025-03,6,Dining & Coffee,335.0,85
+22,2025-03,3,Utilities & Internet,280.0,85
+23,2025-03,5,Transport & Fuel,310.0,85
+24,2025-03,7,Shopping & Electronics,520.0,85
+25,2025-03,4,Healthcare & Pharmacy,190.0,85
+26,2025-03,8,Entertainment & Subscriptions,130.0,85
+27,2025-03,9,Travel & Hotels,320.0,85
+28,2025-04,1,Housing & Rent,1500.0,85
+29,2025-04,2,Groceries,880.0,85
+30,2025-04,6,Dining & Coffee,335.0,85
+31,2025-04,3,Utilities & Internet,280.0,85
+32,2025-04,5,Transport & Fuel,310.0,85
+33,2025-04,7,Shopping & Electronics,520.0,85
+34,2025-04,4,Healthcare & Pharmacy,190.0,85
+35,2025-04,8,Entertainment & Subscriptions,130.0,85
+36,2025-04,9,Travel & Hotels,320.0,85
+37,2025-05,1,Housing & Rent,1500.0,85
+38,2025-05,2,Groceries,880.0,85
+39,2025-05,6,Dining & Coffee,335.0,85
+40,2025-05,3,Utilities & Internet,280.0,85
+41,2025-05,5,Transport & Fuel,310.0,85
+42,2025-05,7,Shopping & Electronics,520.0,85
+43,2025-05,4,Healthcare & Pharmacy,190.0,85
+44,2025-05,8,Entertainment & Subscriptions,130.0,85
+45,2025-05,9,Travel & Hotels,320.0,85
+46,2025-06,1,Housing & Rent,1500.0,85
+47,2025-06,2,Groceries,880.0,85
+48,2025-06,6,Dining & Coffee,335.0,85
+49,2025-06,3,Utilities & Internet,280.0,85
+50,2025-06,5,Transport & Fuel,310.0,85
+51,2025-06,7,Shopping & Electronics,520.0,85
+52,2025-06,4,Healthcare & Pharmacy,190.0,85
+53,2025-06,8,Entertainment & Subscriptions,130.0,85
+54,2025-06,9,Travel & Hotels,320.0,85
+55,2025-07,1,Housing & Rent,1500.0,85
+56,2025-07,2,Groceries,880.0,85
+57,2025-07,6,Dining & Coffee,335.0,85
+58,2025-07,3,Utilities & Internet,280.0,85
+59,2025-07,5,Transport & Fuel,310.0,85
+60,2025-07,7,Shopping & Electronics,520.0,85
+61,2025-07,4,Healthcare & Pharmacy,190.0,85
+62,2025-07,8,Entertainment & Subscriptions,130.0,85
+63,2025-07,9,Travel & Hotels,320.0,85
+64,2025-08,1,Housing & Rent,1500.0,85
+65,2025-08,2,Groceries,880.0,85
+66,2025-08,6,Dining & Coffee,335.0,85
+67,2025-08,3,Utilities & Internet,280.0,85
+68,2025-08,5,Transport & Fuel,310.0,85
+69,2025-08,7,Shopping & Electronics,520.0,85
+70,2025-08,4,Healthcare & Pharmacy,190.0,85
+71,2025-08,8,Entertainment & Subscriptions,130.0,85
+72,2025-08,9,Travel & Hotels,320.0,85
+73,2025-09,1,Housing & Rent,1500.0,85
+74,2025-09,2,Groceries,880.0,85
+75,2025-09,6,Dining & Coffee,335.0,85
+76,2025-09,3,Utilities & Internet,280.0,85
+77,2025-09,5,Transport & Fuel,310.0,85
+78,2025-09,7,Shopping & Electronics,520.0,85
+79,2025-09,4,Healthcare & Pharmacy,190.0,85
+80,2025-09,8,Entertainment & Subscriptions,130.0,85
+81,2025-09,9,Travel & Hotels,320.0,85
+82,2025-10,1,Housing & Rent,1500.0,85
+83,2025-10,2,Groceries,880.0,85
+84,2025-10,6,Dining & Coffee,335.0,85
+85,2025-10,3,Utilities & Internet,280.0,85
+86,2025-10,5,Transport & Fuel,310.0,85
+87,2025-10,7,Shopping & Electronics,520.0,85
+88,2025-10,4,Healthcare & Pharmacy,190.0,85
+89,2025-10,8,Entertainment & Subscriptions,130.0,85
+90,2025-10,9,Travel & Hotels,320.0,85
+91,2025-11,1,Housing & Rent,1500.0,85
+92,2025-11,2,Groceries,880.0,85
+93,2025-11,6,Dining & Coffee,335.0,85
+94,2025-11,3,Utilities & Internet,280.0,85
+95,2025-11,5,Transport & Fuel,310.0,85
+96,2025-11,7,Shopping & Electronics,520.0,85
+97,2025-11,4,Healthcare & Pharmacy,190.0,85
+98,2025-11,8,Entertainment & Subscriptions,130.0,85
+99,2025-11,9,Travel & Hotels,320.0,85
+100,2025-12,1,Housing & Rent,1500.0,85
+101,2025-12,2,Groceries,880.0,85
+102,2025-12,6,Dining & Coffee,335.0,85
+103,2025-12,3,Utilities & Internet,280.0,85
+104,2025-12,5,Transport & Fuel,310.0,85
+105,2025-12,7,Shopping & Electronics,520.0,85
+106,2025-12,4,Healthcare & Pharmacy,190.0,85
+107,2025-12,8,Entertainment & Subscriptions,130.0,85
+108,2025-12,9,Travel & Hotels,320.0,85

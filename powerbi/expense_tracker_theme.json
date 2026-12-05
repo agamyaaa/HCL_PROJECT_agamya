@@ -1,0 +1,29 @@
+{
+  "name": "Personal Expense Tracker Executive Theme",
+  "dataColors": [
+    "#0F4C81",
+    "#00A896",
+    "#F4A261",
+    "#E76F51",
+    "#2A9D8F",
+    "#264653",
+    "#6D597A",
+    "#B56576",
+    "#457B9D",
+    "#9E9E9E"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#0F4C81",
+  "good": "#16A34A",
+  "neutral": "#D97706",
+  "bad": "#DC2626",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 8 }]
+      }
+    }
+  }
+}

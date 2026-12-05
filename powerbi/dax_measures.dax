@@ -1,0 +1,94 @@
+// =============================================================================
+// dax_measures.dax : Power BI DAX Measures for Project 9
+// Personal Expense Tracker and Budget Dashboard
+// =============================================================================
+
+// 1. Core Spend Metrics
+Gross Spend =
+CALCULATE(
+    SUM(fact_expenses[gross_amount]),
+    fact_expenses[txn_type] = "DEBIT"
+)
+
+Total Refunds =
+CALCULATE(
+    SUM(fact_expenses[gross_amount]),
+    fact_expenses[txn_type] = "REFUND"
+)
+
+Net Spend =
+SUM(fact_expenses[signed_amount])
+
+Transaction Count =
+COUNTROWS(fact_expenses)
+
+Avg Debit Ticket =
+CALCULATE(
+    AVERAGE(fact_expenses[gross_amount]),
+    fact_expenses[txn_type] = "DEBIT"
+)
+
+// 2. Budget & Variance Metrics
+Monthly Budget =
+SUM(dim_monthly_budget[budget_limit])
+
+Budget Variance =
+[Monthly Budget] - [Net Spend]
+
+Budget Utilization % =
+DIVIDE([Net Spend], [Monthly Budget], 0)
+
+Budget Breach Status =
+VAR Util = [Budget Utilization %]
+VAR Spend = [Net Spend]
+VAR Limit = [Monthly Budget]
+RETURN
+    IF(
+        ISBLANK(Limit) || Limit = 0,
+        IF(Spend > 0, "BREACHED", "OK"),
+        IF(
+            Spend > Limit,
+            "BREACHED",
+            IF(Util >= 0.85, "WARNING", "OK")
+        )
+    )
+
+Breached Category-Months =
+COUNTROWS(
+    FILTER(
+        budget_breach_alerts,
+        budget_breach_alerts[alert_status] = "BREACHED"
+    )
+)
+
+// 3. Time Intelligence & Share Metrics
+Prev Month Net Spend =
+VAR CurrentMonth = MAX(dim_date[billing_month])
+RETURN
+    CALCULATE(
+        [Net Spend],
+        FILTER(
+            ALL(dim_date),
+            dim_date[billing_month] =
+                FORMAT(EDATE(DATEVALUE(CurrentMonth & "-01"), -1), "yyyy-mm")
+        )
+    )
+
+MoM Spend Growth % =
+VAR PrevSpend = [Prev Month Net Spend]
+RETURN
+    DIVIDE([Net Spend] - PrevSpend, PrevSpend, 0)
+
+Category Spend Share % =
+DIVIDE(
+    [Net Spend],
+    CALCULATE([Net Spend], ALL(dim_category[category_name])),
+    0
+)
+
+Uncategorized Rate % =
+DIVIDE(
+    CALCULATE(COUNTROWS(fact_expenses), dim_category[category_name] = "Uncategorized"),
+    [Transaction Count],
+    0
+)
